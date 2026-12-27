@@ -1,0 +1,341 @@
+:root {
+  font:
+    14px/1.45 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  color-scheme: dark;
+  color: white;
+  background: #000;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#stage {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+body {
+  display: flex;
+  user-select: none;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+[hidden] {
+  display: none !important;
+}
+button,
+select {
+  color: inherit;
+  font: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+button:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 3px solid #ff6a2a;
+  outline-offset: 2px;
+}
+button:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+#stage {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  isolation: isolate;
+  touch-action: pan-y pinch-zoom;
+}
+.slide {
+  position: absolute;
+  transform-origin: 0 0;
+  overflow: hidden;
+  background: #000;
+  contain: paint;
+}
+.layer,
+.part {
+  position: absolute;
+  transform-origin: 0 0;
+}
+.layer {
+  inset: 0;
+  pointer-events: none;
+}
+.part {
+  display: block;
+}
+.part img,
+.part video,
+.sequence {
+  display: block;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+}
+.sequence {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+a.part,
+.media,
+.activity {
+  pointer-events: auto;
+}
+a.part:hover {
+  background: #5580ff18;
+  box-shadow: inset 0 0 0 2px #5580ff7a;
+}
+.media {
+  overflow: hidden;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.media > * {
+  grid-area: 1/1;
+  min-width: 0;
+  min-height: 0;
+}
+.media video,
+.media audio {
+  width: 100%;
+  height: 100%;
+}
+.media audio {
+  height: 54px;
+  align-self: end;
+}
+.media .play {
+  z-index: 1;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  background: #131314af;
+  width: 1em;
+  height: 1em;
+  border-radius: 100%;
+  border: 1px solid #fff8;
+  line-height: 1;
+}
+.play::before {
+  content: '';
+  border-left: 0.29em solid white;
+  border-top: 0.18em solid transparent;
+  border-bottom: 0.18em solid transparent;
+  transform: translateX(0.04em);
+}
+.media[data-playing='true'] .play {
+  display: none;
+}
+.media:has(video[controls]) .play {
+  pointer-events: none;
+}
+.media .problem {
+  position: absolute;
+  bottom: 10%;
+  background: #151516c9;
+  padding: 0.45em 0.9em;
+  border-radius: 0.6em;
+  color: white;
+  font-size: clamp(12px, 0.28em, 36px);
+}
+.activity {
+  overflow: hidden;
+  color: #181821;
+  background: #fff;
+  border-radius: 32px;
+  box-shadow: inset 0 0 0 2px #0001;
+  display: flex;
+  flex-direction: column;
+}
+.activity .meta {
+  display: flex;
+  align-items: center;
+  flex: 0 0 28px;
+  justify-content: space-between;
+  color: #6b63ad;
+  font-size: 19px;
+  text-transform: uppercase;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+}
+.activity h2 {
+  margin: 0;
+  font-size: 36px;
+  line-height: 1.15;
+  display: flex;
+  align-items: center;
+  height: 76px;
+  flex-shrink: 0;
+  overflow-wrap: anywhere;
+}
+.answers {
+  display: flex;
+  margin-top: 16px;
+  flex: 1;
+  gap: 16px;
+  min-height: 0;
+}
+.answers.column {
+  flex-direction: column;
+}
+.answers button {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  padding: 0 20px;
+  font-size: 28px;
+  font-weight: 500;
+  text-align: start;
+  border-radius: 14px;
+  background: #f2f1f8;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+.answers.column button {
+  justify-content: flex-start;
+  gap: 16px;
+  flex: 0 0 88px;
+}
+.answers.column button::before {
+  content: '';
+  flex: 0 0 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--marker);
+}
+.answers.column span {
+  margin-left: auto;
+}
+.answers button:hover {
+  filter: brightness(0.97);
+}
+.answers button[aria-pressed='true'] {
+  box-shadow: inset 0 0 0 4px #7664d9;
+}
+.answers i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  z-index: -1;
+  transition: width 0.25s;
+  background: #7564dc30;
+}
+.answers span {
+  font-size: 22px;
+  font-weight: 600;
+}
+.answers:not(.column) span {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 16px;
+}
+nav {
+  position: fixed;
+  z-index: 20;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  padding: 6px;
+  border: 1px solid #fff3;
+  border-radius: 15px;
+  background: #212122e8;
+  color: #fff;
+  box-shadow: 0 2px 12px #0004;
+  backdrop-filter: blur(20px);
+  transition: opacity 0.2s;
+}
+nav button,
+nav select {
+  display: grid;
+  place-items: center;
+  min-width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  font-size: 20px;
+  padding: 0 9px;
+}
+nav button:hover:not(:disabled),
+nav select:hover,
+nav button[aria-pressed='true'] {
+  background: #ffffff22;
+}
+nav select {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  appearance: none;
+  cursor: pointer;
+  text-align: center;
+}
+nav option {
+  background: #222;
+  color: #fff;
+}
+nav .rule {
+  width: 1px;
+  margin: 0 4px;
+  height: 22px;
+  background: #fff3;
+}
+body.idle nav:not(:hover):not(:focus-within) {
+  opacity: 0;
+  pointer-events: none;
+}
+body.idle #stage {
+  cursor: none;
+}
+aside {
+  width: min(30vw, 420px);
+  padding: 24px;
+  background: #19191b;
+  border-left: 1px solid #ffffff22;
+  user-select: text;
+  overflow-y: auto;
+}
+aside header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 15px;
+  font-weight: 600;
+}
+aside #note {
+  margin-top: 1rem;
+  font-size: 16px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 700px) {
+  body {
+    flex-direction: column;
+  }
+  aside {
+    width: 100%;
+    height: 34%;
+    padding: 16px 16px 80px;
+  }
+  nav button,
+  nav select {
+    min-width: 32px;
+    padding: 0 7px;
+  }
+}

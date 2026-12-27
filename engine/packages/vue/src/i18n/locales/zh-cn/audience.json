@@ -1,0 +1,20 @@
+{
+  "title": "现场观众",
+  "hint": "在同一 Wi-Fi 下演示幻灯片并收集投票。",
+  "network": "本地网络",
+  "privacy": "此本地链接未加密。请仅在受信任的网络上使用。获得链接的任何人都能查看当前幻灯片并投票。",
+  "limits": "演讲者备注不会共享。音视频仅在此设备上播放。",
+  "start": "开始共享",
+  "stop": "停止共享",
+  "join": "扫码观看并投票",
+  "pause": "暂停共享",
+  "resume": "继续共享",
+  "viewers": "观众",
+  "link": "复制链接",
+  "copied": "链接已复制",
+  "offline": "Connect to a private Wi-Fi or Ethernet network, then try again.",
+  "failed": "Sharing stopped. Check local network access in System Settings and try again.",
+  "copyFailed": "Select the link and copy it manually.",
+  "refresh": "刷新",
+  "close": "关闭"
+}

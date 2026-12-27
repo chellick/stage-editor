@@ -1,0 +1,38 @@
+split|Split vector|Разделить вектор
+offset|Offset vector|Сместить контур
+offsetBy|Offset|Смещение
+corners|Corners|Углы
+miter|Sharp|Острые
+round|Round|Скруглённые
+bevel|Bevel|Скошенные
+limit|Miter limit|Предел стыка
+limitHint|Sharp corners longer than this multiple of the offset become beveled.|Если длина острия превысит смещение в указанное число раз, угол станет скошенным.
+amountHint|Positive values expand filled areas. Negative values shrink them.|Положительное значение расширяет заливку, отрицательное уменьшает её.
+openHint|Change the sign to move an open path to the opposite side.|Смена знака переносит открытый контур на другую сторону.
+copy|Keep original|Сохранить оригинал
+preview|Preview|Предпросмотр
+original|Original|Оригинал
+result|Result|Результат
+keepHoles|Keep holes with the outer path|Сохранить отверстия вместе с внешним контуром
+pieces|Resulting layers|Слоёв получится
+splitHint|Separate disconnected paths into editable layers.|Каждый отдельный контур станет редактируемым слоем.
+cutHint|Each selected point opens a path. Selected segments split at their midpoint.|В выбранных точках контур разомкнётся. Выбранные сегменты разделятся посередине.
+single|These contours form one shape. Separate the holes to create more layers.|Контуры образуют одну фигуру. Отделите отверстия, чтобы получить несколько слоёв.
+nothing|No independent paths. Select a point or segment in vector edit mode.|Нет отдельных контуров. Выберите точку или сегмент в режиме редактирования вектора.
+empty|The shape disappears at this offset. Try a smaller value.|При таком смещении фигура исчезнет. Уменьшите смещение.
+failed|This path cannot be offset at this distance. Try a smaller value.|Не удалось сместить этот контур на заданное расстояние. Уменьшите смещение.
+invalid|Enter an offset between −10,000 and 10,000 and a miter limit from 1 to 1,000.|Укажите смещение от −10 000 до 10 000 и предел стыка от 1 до 1000.
+stale|The selection changed. Close this window and select the layers again.|Выделение изменилось. Закройте окно и снова выберите слои.
+apply|Apply|Применить
+offsetLabel|Offset vector|Сместить контур
+splitLabel|Split vector|Разделить вектор
+distanceUnit|px|пкс
+simplify|Simplify vector|Упростить вектор
+precision|Tolerance|Допуск
+deviation|Max. deviation|Отклонение до
+anchors|Points|Точки
+whole|All points|Все точки
+simplifyHint|Choose the largest allowed change in the path. Endpoints and junctions stay fixed.|Задайте допустимое отклонение от контура. Концы и точки ветвления останутся на месте.
+selectedHint|Only selected points can be removed. Endpoints and junctions stay fixed.|Упрощаются только выделенные точки. Концы и точки ветвления останутся на месте.
+unchanged|No points can be removed at this tolerance.|При таком допуске нельзя удалить ни одной точки.
+invalidTolerance|Enter a tolerance from 0 to 1,000 px.|Укажите допуск от 0 до 1000 пкс.

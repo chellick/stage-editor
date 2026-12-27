@@ -1,0 +1,102 @@
+heading|Local assistant|Локальный помощник
+menu|Create from text…|Создать из текста…
+short|Assistant|Помощник
+new|New slides|Новые слайды
+plan|From outline|Из плана
+edit|Edit text|Правка текста
+create|Generate outline|Создать план
+generate|Generate|Подготовить текст
+retry|Try again|Ещё вариант
+insert|Insert slides|Вставить слайды
+prepare|Build from outline|Разобрать план
+request|What would you like to present?|О чём презентация?
+prompt|Describe your audience, topic and key points.|Укажите тему, аудиторию и основные мысли.
+editPrompt|Describe the desired change.|Что изменить в тексте?
+source|Source material|Исходный материал
+sourceHint|Paste text or attach a document|Вставьте текст или выберите документ
+planHint|Start each slide with # and the title. Use – for key points and > for presenter notes.|Начните слайд с # и заголовка. Пункты отмечайте тире, а заметки знаком >.
+sample|Use example|Загрузить пример
+manualHint|The text is kept as written. A blank line separates plain-text slides.|Текст сохраняется без переписывания. В обычном тексте слайды отделяются пустой строкой.
+choose|Attach text, PDF, Word or PowerPoint|Добавить текст, PDF, Word или PowerPoint
+selection|Selection|Выделение
+slide|This slide|Этот слайд
+deck|Slide deck|Вся презентация
+outline|Current outline|Текущий план
+nothing|There is no text in this selection.|В выделении нет текста.
+many|Select one text layer first.|Сначала выберите один текстовый слой.
+count|Slides|Слайдов
+notes|Generate presenter notes|Добавить заметки докладчика
+lang|Output language|Язык ответа
+theme|Style|Стиль
+layout|Layout|Макет
+auto|Auto|Автоматически
+cover|Cover|Обложка
+list|List|Список
+columns|Columns|Колонки
+split|Split|Разделение
+statement|Statement|Тезис
+image|Media placeholder|Место для медиа
+process|Process|Этапы
+preview|Preview|Предпросмотр
+result|Result|Результат
+title|Slide title|Заголовок слайда
+bullet|One point per line|Каждый пункт с новой строки
+moveUp|Move up|Переместить выше
+moveDown|Move down|Переместить ниже
+newCard|Add slide|Добавить слайд
+copy|Copy text|Скопировать текст
+copied|Copied|Скопировано
+apply|Replace selected text|Заменить выделенный текст
+applyNotes|Set presenter notes|Записать в заметки
+summary|Summarize|Резюме
+shorten|Shorten|Сократить
+translate|Translate|Перевести
+feedback|Review|Разбор
+speak|Speaker notes|Речь
+rewrite|Rewrite|Переписать
+summaryTask|Summarize the source in three clear takeaways.|Сформулируй три главных вывода из исходного материала.
+shortenTask|Cut the source text in half. Preserve its meaning, names and numbers.|Сократи текст вдвое. Сохрани смысл, имена и числа. Верни только итоговый текст.
+rewriteTask|Rewrite the text in plain language. Preserve each fact and all numbers.|Перепиши текст простым языком. Сохрани все факты и числа. Верни только итоговый текст.
+translateTask|Translate the source into the output language, preserving names and numbers.|Переведи на выбранный язык. Сохрани имена и числа. Верни только перевод.
+speakTask|Write a short first-person speaker script. Keep the numbers. Do not invent details.|Напиши короткую речь докладчика от первого лица по тексту слайда. Сохрани числа, не добавляй вымышленных фактов.
+feedbackTask|Review this slide deck. Identify two weaknesses and suggest specific edits.|Проанализируй текст презентации. Найди два слабых места и предложи конкретные правки.
+stop|Stop|Остановить
+running|Writing on this Mac…|Пишу на этом Mac…
+preparing|Preparing slides…|Готовлю слайды…
+ready|Review the outline|Проверьте план
+start|A draft will appear here|Здесь появится черновик
+empty|Edit titles, change layouts and reorder slides before inserting.|Перед вставкой можно изменить текст, выбрать макеты и переставить слайды.
+private|Runs on this Mac. Text stays on the device.|Работает на этом Mac. Текст остаётся на устройстве.
+review|Check names, numbers and claims before presenting.|Перед показом проверьте факты, имена и цифры.
+missing|This build has no local model. You can still import an outline.|В сборке нет локальной модели. Доступен импорт из плана.
+busy|Another request is running.|Помощник уже выполняет другое задание.
+timeout|Generation took too long. Try a shorter prompt.|Генерация заняла слишком много времени. Сократите запрос.
+runtime|Could not run the local model.|Не удалось запустить локальную модель.
+invalid|Check the request and source text.|Проверьте запрос и исходный текст.
+cancelled|Stopped. The deck is unchanged.|Остановлено. Презентация не изменилась.
+length|Shorten the source text for this request.|Для этого запроса нужно сократить исходный текст.
+limit|The model reached its length limit. Review the draft.|Модель достигла лимита длины. Проверьте черновик.
+stale|The source changed. Reselect it and try again.|Исходный текст изменился. Выберите его заново.
+overflow|Split long slides into shorter ones before inserting.|Разделите перегруженные слайды на несколько коротких.
+max|Insert up to 120 slides at a time.|За один раз можно вставить до 120 слайдов.
+fileError|No readable text. Choose an unlocked PDF with selectable text or a supported text document under 32 MB.|Не удалось прочитать текст. Выберите PDF с выделяемым текстом без пароля или документ до 32 МБ.
+template|Make a presentation based on the source. Keep all figures as given.|Сделай презентацию по материалу. Сохрани приведённые числа и факты.
+pdf|Import PDF pages…|Импортировать страницы PDF…
+pdfInfo|Each page becomes a separate slide. The original PDF stays unchanged.|На каждую страницу создаётся отдельный слайд. Исходный PDF не изменится.
+pdfEditable|Keep text editable|Сделать текст редактируемым
+pdfEditableInfo|Straight text becomes separate lines. Scans, rotated text and complex artwork stay in the picture. Fonts and spacing may vary.|Обычный текст станет отдельными строками. Сканы, повёрнутые надписи и сложная графика останутся в картинке. Шрифты и интервалы могут отличаться.
+pdfFile|Choose PDF|Выбрать PDF
+pdfPages|Page range|Страницы
+pdfRange|Use ranges such as 1–3, 5 or 8–12.|Укажите номера или диапазоны, например 1–3, 5, 8–12.
+pdfFailed|Cannot read this PDF. Try an unlocked file up to 128 MB.|Не удалось прочитать PDF. Попробуйте файл без пароля до 128 МБ.
+pageNumber|Page|Страница
+pages|pages|стр.
+fromSlide|Use slide|Из слайда
+startOver|Clear draft|Очистить черновик
+splitSlide|Split into slides|Разбить на слайды
+ask|Ask|Спросить
+applyAll|Update presentation|Обновить презентацию
+notesLabel|Presenter notes|Заметки докладчика
+noResult|No text returned. Try rephrasing your request.|Нет готового текста. Попробуйте изменить запрос.
+extraFigures|These numbers do not appear in the source or prompt|Этих чисел нет в исходном материале и задании
+firstDraft|Start with a draft|Черновик речи

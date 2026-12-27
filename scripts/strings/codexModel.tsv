@@ -1,0 +1,10 @@
+description|Use your Codex CLI sign-in. No API key needed.|Используется ваш вход в Codex CLI. Ключ API не нужен.
+ready|Signed in to Codex|Вход в Codex выполнен
+missing|Install Codex CLI, then check again.|Установите Codex CLI и повторите проверку.
+login|Run codex login in Terminal, then check again.|Выполните codex login в Терминале и повторите проверку.
+checking|Checking Codex…|Проверяем Codex…
+refresh|Check again|Проверить снова
+defaultModel|Codex default|По умолчанию в Codex
+model|Codex model|Модель Codex
+activate|Use Codex for Design|Выбрать Codex для дизайна
+active|Design model|Модель для дизайна

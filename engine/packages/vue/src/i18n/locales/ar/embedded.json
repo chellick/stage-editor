@@ -1,0 +1,15 @@
+{
+  "choose": "نموذج من ‎.fig…",
+  "heading": "تضمين نموذج",
+  "description": "Choose a starting frame. Only linked screens are saved in the presentation. External links, variables and conditions are skipped.",
+  "start": "إطار البداية",
+  "embed": "تضمين",
+  "replace": "استبدال من ‎.fig…",
+  "frames": "الشاشات",
+  "actions": "التفاعلات",
+  "hints": "إظهار نقاط التفاعل",
+  "error": "Couldn’t open this prototype. Choose a local .fig file with visible frames.",
+  "limited": "This flow is too large. Choose a smaller file or flow. Limits are 128 MiB source, 80 screens, 512 interactions and 64 MiB in images.",
+  "loading": "جارٍ إعداد الشاشات…",
+  "static": "No supported interactions on this frame. You can embed it as a static preview."
+}

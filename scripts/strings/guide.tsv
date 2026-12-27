@@ -1,0 +1,73 @@
+heading|Stage guide|Руководство по Stage
+search|Search the guide|Поиск по руководству
+empty|No topics found. Try a keyboard shortcut or a file format.|Совпадений нет. Попробуйте сочетание клавиш или формат файла.
+clear|Clear search|Сбросить поиск
+first|Getting started|Первые шаги
+firstTitle|Try a presentation in a minute|Знакомство за минуту
+firstA|Open Orbit, a six-slide example with a looping video, a chart and a poll. Every element can be edited. Save a copy with ⌘S.|Откройте Orbit. В шести слайдах есть зацикленное видео, диаграмма и опрос. Элементы можно редактировать. Нажмите ⌘S, чтобы сохранить копию.
+firstB|Select a slide thumbnail, then double-click its title on the canvas. Use Shift D for layers, vector paths and auto layout. Press it again to return.|Выберите миниатюру слева. Дважды щёлкните заголовок на холсте. Нажмите ⇧D для доступа к слоям, векторам и автолейауту. Ещё одно нажатие вернёт к слайдам.
+firstC|Click Play at the top right or press ⌥⌘Enter. Advance with the right arrow. Press Esc to return to the editor.|Нажмите треугольник вверху справа или ⌥⌘Enter. Листайте стрелкой вправо. Для выхода нажмите Esc.
+layout|Slides and themes|Слайды и стили
+layoutTitle|Make your own template|Соберите свой шаблон
+layoutA|Choose New slide in the left panel and open a collection to insert one layout or the entire deck. Use ⇧S for a blank slide.|Выберите «Новый слайд» слева. Откройте коллекцию и вставьте один макет или весь набор. Для пустого слайда нажмите ⇧S.
+layoutB|Select the slide itself, then edit Template style on the right. Change a named color or a heading style to update linked elements together.|Выберите сам слайд и откройте «Стиль шаблона» справа. Измените цвет или стиль заголовка по имени. Обновятся связанные с ним объекты.
+layoutC|Click the bookmark in New slide to save your layout. Publish reusable styles and components under Libraries on this Mac.|Нажмите на закладку в окне «Новый слайд», чтобы сохранить свой макет. В разделе «Библиотеки» можно опубликовать на этом Mac стили и компоненты для других файлов.
+layoutDo|Browse layouts|Выбрать макет
+media|Video and images|Видео и изображения
+mediaTitle|Place a clip or make it the background|Добавьте ролик или сделайте его фоном
+mediaA|Drop a video, audio file or image on the canvas. Resize it using the handles. For a full-slide clip, click the slide and choose the media option in Background.|Перетащите видео, звук или картинку на холст. Потяните за угол, чтобы изменить размер. Для видео на весь слайд выберите сам слайд и нажмите на значок изображения в разделе «Фон».
+mediaB|Select a clip to trim its ends, set playback speed and volume, or turn on looping. Try the result in Play. H.264 video with AAC in MP4 works well for sharing.|Выберите ролик, чтобы обрезать начало и конец, отрегулировать скорость и громкость или включить повтор. Посмотрите результат в режиме показа. Для обмена удобно использовать MP4 с H.264 и AAC.
+mediaC|For a photo, adjust the crop, blur and tint. Try Remove background or recognize text with Apple Vision. Review the detected lines before creating a slide.|У фотографии можно изменить кадрирование, размытие и оттенок. Удалите фон или извлеките текст через Apple Vision. До вставки проверьте распознанные строки.
+mediaDo|Choose a file|Выбрать файл
+type|Text and fonts|Текст и шрифты
+typeTitle|Set type one word at a time|Настройте текст до отдельного слова
+typeA|Press T and click the canvas. While editing, select a word before changing its weight or color. ⇧⌘U adds a link to a slide or a web page.|Нажмите T и щёлкните на холсте. Выделите слово и измените его насыщенность или цвет. Сочетание ⇧⌘U добавляет ссылку на слайд или сайт.
+typeB|Open Fonts to import TTF, OTF, TTC, OTC or WOFF2. Imported fonts stay in your local Stage profile. The macOS font collection is unchanged.|Откройте «Шрифты», чтобы добавить TTF, OTF, TTC, OTC или WOFF2. Файлы останутся в локальном профиле Stage. Системная коллекция macOS не изменится.
+typeC|Preview by writing system, then use Replace fonts or Check spelling from the Slide menu. You can apply one change across a deck.|Выберите письменность и проверьте набор на своём тексте. Команды «Заменить шрифты» и «Проверить орфографию» в меню «Слайд» работают сразу со всей презентацией.
+typeDo|Open fonts|Открыть шрифты
+files|PDF and PowerPoint|PDF и PowerPoint
+filesTitle|Bring in an existing deck|Перенесите готовую презентацию
+filesA|Use ⌘O to open a local .deck or .pptx file. Save a new .deck for editing. PowerPoint effects, charts and fonts may look different.|Нажмите ⌘O и выберите .deck или .pptx. Для редактирования сохраните отдельный файл .deck. Эффекты, диаграммы и шрифты PowerPoint могут выглядеть иначе.
+filesB|In Import PDF pages, choose a range. Keep a page as an image for a faithful copy. Enable editable text to separate simple text lines from the background.|При импорте PDF выберите страницы. Чтобы сохранить оформление, оставьте страницы картинками. Включите редактирование текста, чтобы отделить простые строки от фона.
+filesC|For a scan or an outlined title, select the image and recognize text. Compare the result with the original, especially tables and figures.|Если страница отсканирована или буквы переведены в кривые, выберите картинку и распознайте текст. Сверьте результат с оригиналом, особенно таблицы и числа.
+filesDo|Import PDF pages|Импортировать PDF
+motion|Motion and notes|Анимация и заметки
+motionTitle|Build the story step by step|Настройте порядок показа
+motionA|In Animate, select the slide to set a transition or select an object to set its entrance or exit. For Smart Animate, keep matching layer names and nesting on both slides.|Во вкладке «Анимация» выберите слайд для перехода или объект для появления и исчезновения. Для Smart Animate сохраните имена и вложенность общих слоёв на двух слайдах.
+motionB|Choose on click, with previous or after previous and set a delay. Use the preview before rehearsing the whole deck.|Задайте запуск по щелчку, одновременно с предыдущим эффектом или после него. Укажите задержку и проверьте анимацию в предпросмотре.
+motionC|Press Enter with the slide selected and add presenter notes below it. Use ⇧⌥⌘Enter for the private presenter window. Share only the projection on a call.|Выберите слайд и нажмите Enter, чтобы внести заметки внизу. Сочетание ⇧⌥⌘Enter открывает отдельное окно докладчика. В звонке показывайте только окно со слайдами.
+motionDo|Rehearse timings|Начать репетицию
+collab|Presenting together|Совместная работа
+collabTitle|Choose who can see and edit|Выберите права участников
+collabA|To collect votes, add a live interaction. Start the audience room from Share and show the QR code. Participants need access to the same trusted network.|Добавьте интерактивный опрос, откройте комнату зрителей через «Поделиться» и покажите QR-код. Подключитесь к одной доверенной локальной сети.
+collabB|The audience link uses local HTTP and shows slide images. It does not send private presenter notes. Stop the room to invalidate the link.|Ссылка для зрителей работает по HTTP в локальной сети. Зрители получают изображения слайдов. Заметки докладчика остаются в вашем окне. Остановите комнату, чтобы отключить ссылку.
+collabC|For co-editing, both Macs need Stage. Send the separate editor invitation only to trusted collaborators. It gives access to edit and copy the document, including its notes.|Для совместного редактирования на обоих Mac нужен Stage. Отправляйте отдельное приглашение редактора только соавторам, которым доверяете. Они смогут менять и копировать презентацию вместе с заметками.
+collabDo|Open sharing options|Открыть доступ
+extensions|Plugins|Плагины
+extensionsTitle|Run a plugin or write one|Запустите плагин или напишите свой
+extensionsA|Open Plugins. Search for Chapter map, then open its code. Choose Insert or update and run it on a copy of Orbit to make a clickable contents slide.|В плагинах найдите Chapter map и откройте его код. Выберите Insert or update и запустите на копии Orbit. Появится слайд с кликабельным оглавлением.
+extensionsB|Import a JS file, a folder or a ZIP with manifest.json. Review the code and save the plugin locally. Repeat the last plugin with ⌥⌘P.|Импортируйте JS, папку или ZIP с manifest.json. Проверьте код и сохраните плагин на этом Mac. Последний плагин можно вызвать через ⌥⌘P.
+extensionsC|Write JS or TypeScript directly in Stage. Try Page meter for a progress bar. Export ZIP to share the source and runnable code.|Пишите JS или TypeScript прямо в Stage. Откройте Page meter, чтобы добавить полосу прогресса. При экспорте ZIP вы получите исходник и готовый код.
+extensionsDo|Browse plugins|Открыть плагины
+assistant|Local assistant|Помощник
+assistantTitle|Turn a draft into slides|Превратите текст в слайды
+assistantA|Paste notes or select a PDF, DOCX, PPTX or text file. In outline mode, use a heading for each slide and a line starting with > for presenter notes.|Вставьте текст или выберите файл PDF, DOCX, PPTX или TXT. В режиме плана используйте заголовок для каждого слайда, а строки заметок начинайте со знака >.
+assistantB|Use the local model for a first draft, translation or shorter wording. It runs on this Mac when requested. Review all facts, names and numbers.|Локальная модель составит черновик, переведёт или сократит текст. Она запускается по запросу на этом Mac. Проверьте все факты, имена и числа.
+assistantC|Edit, reorder and duplicate cards in the preview. Insert the plan as editable slides. Undo the whole insertion with ⌘Z.|Меняйте текст, порядок и количество карточек в предпросмотре. Вставьте план как набор редактируемых слайдов. Нажмите ⌘Z для отмены всей вставки.
+assistantDo|Start a draft|Открыть помощника
+export|Saving and export|Сохранение и экспорт
+exportTitle|Prepare a copy for the audience|Подготовьте копию для зрителей
+exportA|Save your original in .deck with ⌘S. Use ⌥⌘S to create a named local version. Recovery copies and version history are available from Home.|Сохраните оригинал в .deck через ⌘S. Сочетание ⌥⌘S создаст локальную версию с названием. История и копии для восстановления доступны на главной странице.
+exportB|Open Share and choose slides for PDF, PowerPoint or PNG. Type numbers in your preferred order. In this view, notes and skipped slides are excluded unless you enable them.|Нажмите «Поделиться» и «Выбрать слайды» для PDF, PowerPoint или PNG. Введите номера в нужном порядке. В этом окне заметки и пропущенные слайды включаются отдельно.
+exportC|Choose HTML for interactive offline playback, MP4 for a movie, PDF or PNG for fixed pages. PowerPoint can contain presenter notes. Check the exported copy before sharing.|Выберите HTML для автономного интерактивного показа, MP4 для фильма, PDF или PNG для статичных страниц. PowerPoint может содержать заметки докладчика. Просмотрите файл перед отправкой.
+exportDo|Check presentation|Проверить презентацию
+next|Next topic|Следующая тема
+samples|Plugin examples|Примеры плагинов
+sampleHint|Open source code|Открыть код
+showcase|Place a local video with a caption|Видео с подписью
+repeater|Repeat a selection and inspect the slide|Повторы и статистика выделения
+chapters|Make a linked table of contents|Кликабельное оглавление
+moreExamples|Figma open source examples|Открытые примеры Figma
+sampleError|Could not open this example.|Не удалось открыть пример.
+
+pageMeter|TypeScript · Progress across slides|TypeScript · Индикатор прогресса

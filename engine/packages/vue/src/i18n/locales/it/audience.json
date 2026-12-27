@@ -1,0 +1,20 @@
+{
+  "title": "Pubblico in diretta",
+  "hint": "Presenta e raccogli voti sulla stessa rete Wi-Fi.",
+  "network": "Rete locale",
+  "privacy": "Il link locale non è cifrato. Usalo solo su reti affidabili. Chiunque abbia il link può vedere la diapositiva attuale e votare.",
+  "limits": "Le note restano private. Video e audio solo su questo dispositivo.",
+  "start": "Avvia condivisione",
+  "stop": "Interrompi condivisione",
+  "join": "Scansiona per seguire e votare",
+  "pause": "Pausa",
+  "resume": "Riprendi",
+  "viewers": "Spettatori",
+  "link": "Copia link",
+  "copied": "Link copiato",
+  "offline": "Connect to a private Wi-Fi or Ethernet network, then try again.",
+  "failed": "Sharing stopped. Check local network access in System Settings and try again.",
+  "copyFailed": "Select the link and copy it manually.",
+  "refresh": "Aggiorna",
+  "close": "Chiudi"
+}

@@ -1,0 +1,15 @@
+{
+  "choose": ".fig からプロトタイプ…",
+  "heading": "プロトタイプを埋め込む",
+  "description": "Choose a starting frame. Only linked screens are saved in the presentation. External links, variables and conditions are skipped.",
+  "start": "開始フレーム",
+  "embed": "埋め込む",
+  "replace": ".fig から置換…",
+  "frames": "画面",
+  "actions": "インタラクション",
+  "hints": "ホットスポットを表示",
+  "error": "Couldn’t open this prototype. Choose a local .fig file with visible frames.",
+  "limited": "This flow is too large. Choose a smaller file or flow. Limits are 128 MiB source, 80 screens, 512 interactions and 64 MiB in images.",
+  "loading": "画面の準備中…",
+  "static": "No supported interactions on this frame. You can embed it as a static preview."
+}

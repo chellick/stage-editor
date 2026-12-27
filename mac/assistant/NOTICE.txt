@@ -1,0 +1,15 @@
+Stage Assistant
+
+The offline assistant uses the Qwen3.5-4B text model by the Qwen team.
+Original model https://huggingface.co/Qwen/Qwen3.5-4B
+Quantization by Unsloth https://huggingface.co/unsloth/Qwen3.5-4B-GGUF
+Revision e87f176479d0855a907a41277aca2f8ee7a09523
+Unmodified Qwen3.5-4B-Q4_K_M.gguf
+SHA-256 00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4
+License Apache 2.0. See LICENSE-Qwen.txt.
+
+The assistant executable includes llama.cpp and ggml from
+https://github.com/ggml-org/llama.cpp/tree/7b923e60af99239b876f33c192b736623ab573cf
+License MIT. See LICENSE-llama.cpp.txt.
+
+The editor launches a local text-only process. Generated content requires review.

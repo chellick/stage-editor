@@ -1,0 +1,61 @@
+edit|Edit template style|Изменить стиль шаблона
+new|New template style|Новый стиль шаблона
+duplicate|Duplicate style|Дублировать стиль
+remix|Remix template colors|Перемешать цвета шаблона
+apply|Apply to all slides|Применить ко всем слайдам
+slideOnly|Only this slide|Только этот слайд
+linked|Slides with this template style update together.|Все слайды с этим стилем меняются вместе.
+useStyle|Apply text style|Применить стиль текста
+styleName|Style name|Название стиля
+editText|Edit text style|Изменить стиль текста
+text|Text styles|Стили текста
+colors|Colors|Цвета
+typeName|Text style|Стиль текста
+newText|Add text style|Добавить стиль текста
+newPaint|Add color|Добавить цвет
+editPaint|Edit color|Изменить цвет
+removeText|Delete text style|Удалить стиль текста
+removePaint|Delete color|Удалить цвет
+family|Font|Шрифт
+weight|Weight|Насыщенность
+italic|Italic|Курсив
+line|Line height|Высота строки
+tracking|Letter spacing|Межбуквенный интервал
+size|Font size|Размер шрифта
+reset|Reset template style|Сбросить стиль шаблона
+white|White|Белый
+black|Black|Чёрный
+light|Light slides|Светлые слайды
+dark|Dark slides|Тёмные слайды
+contrast|High contrast|Высокий контраст
+styles|Template styles|Стили шаблонов
+menu|More options|Другие действия
+copy|Copy|Копия
+name|Name|Название
+solid|Single color|Сплошной цвет
+gradient|Gradient|Градиент
+media|Image or video|Изображение или видео
+remove|Remove|Удалить
+choose|Choose image or video…|Выбрать фото или видео…
+replace|Replace…|Заменить…
+linear|Linear|Линейный
+radial|Radial|Радиальный
+diamond|Diamond|Ромбовидный
+angular|Angular|Угловой
+angle|Angle|Угол
+opacity|Opacity|Непрозрачность
+addStop|Add color stop|Добавить точку
+stop|Color stop|Точка градиента
+reverse|Reverse colors|Обратить цвета
+position|Position|Положение
+flip|Rotate 90°|Повернуть на 90°
+image|Image|Изображение
+video|Video|Видео
+fit|Fit|Вместить
+fill|Fill|Заполнить
+color|Color|Цвет
+inDeck|In this file|В этом файле
+more|More styles|Другие стили
+detach|Detach style|Отвязать стиль
+allText|Change all fonts|Сменить все шрифты
+custom|Custom|Свой стиль

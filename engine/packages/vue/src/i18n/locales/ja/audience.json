@@ -1,0 +1,20 @@
+{
+  "title": "ライブ視聴者",
+  "hint": "同じ Wi-Fi でスライドを表示し、投票を集めます。",
+  "network": "ローカルネットワーク",
+  "privacy": "ローカルリンクは暗号化されていません。信頼できるネットワークでのみ使用してください。リンクを持つ全員が現在のスライドを閲覧し、投票できます。",
+  "limits": "発表者ノートは非公開です。動画と音声はこの端末のみで再生されます。",
+  "start": "共有を開始",
+  "stop": "共有を終了",
+  "join": "スキャンして視聴・投票",
+  "pause": "一時停止",
+  "resume": "共有を再開",
+  "viewers": "視聴者",
+  "link": "リンクをコピー",
+  "copied": "コピーしました",
+  "offline": "Connect to a private Wi-Fi or Ethernet network, then try again.",
+  "failed": "Sharing stopped. Check local network access in System Settings and try again.",
+  "copyFailed": "Select the link and copy it manually.",
+  "refresh": "更新",
+  "close": "閉じる"
+}

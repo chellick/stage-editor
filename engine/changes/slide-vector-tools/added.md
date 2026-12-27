@@ -1,0 +1,1 @@
+- Preview, split, simplify and offset editable vector paths in slides. Keep cut-outs with their outer contours, check the change in anchor count and choose sharp, round or beveled joins. Keep a copy of the original or undo the entire operation in one step.

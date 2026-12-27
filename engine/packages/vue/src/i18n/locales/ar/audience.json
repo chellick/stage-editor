@@ -1,0 +1,20 @@
+{
+  "title": "الجمهور المباشر",
+  "hint": "قدّم الشرائح واجمع الأصوات عبر شبكة Wi-Fi نفسها.",
+  "network": "الشبكة المحلية",
+  "privacy": "الرابط المحلي غير مشفر. استخدمه فقط على شبكة موثوقة. يمكن لأي شخص يملك الرابط رؤية الشريحة الحالية والتصويت.",
+  "limits": "تبقى ملاحظات المتحدث خاصة، ويعمل الصوت والفيديو على هذا الجهاز فقط.",
+  "start": "بدء المشاركة",
+  "stop": "إيقاف المشاركة",
+  "join": "امسح الرمز للمشاهدة والتصويت",
+  "pause": "إيقاف مؤقت",
+  "resume": "استئناف المشاركة",
+  "viewers": "المشاهدون",
+  "link": "نسخ الرابط",
+  "copied": "تم نسخ الرابط",
+  "offline": "Connect to a private Wi-Fi or Ethernet network, then try again.",
+  "failed": "Sharing stopped. Check local network access in System Settings and try again.",
+  "copyFailed": "Select the link and copy it manually.",
+  "refresh": "تحديث",
+  "close": "إغلاق"
+}

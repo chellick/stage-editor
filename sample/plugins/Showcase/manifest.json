@@ -1,0 +1,29 @@
+{
+  "name": "Showcase",
+  "api": "1.0.0",
+  "editorType": [
+    "slides"
+  ],
+  "main": "code.js",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  },
+  "parameters": [
+    {
+      "key": "clip",
+      "name": "Video",
+      "stageType": "video"
+    },
+    {
+      "key": "layout",
+      "name": "Layout"
+    },
+    {
+      "key": "caption",
+      "name": "Caption",
+      "allowFreeform": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+title|Version history|История версий
+newVersion|Save a version|Сохранить версию
+name|Version name|Название версии
+notes|Description|Описание
+hint|What changed?|Что изменилось?
+optional|Optional|Необязательно
+current|This presentation|Эта презентация
+all|All presentations|Все презентации
+empty|No versions saved here yet.|Здесь пока нет сохранённых версий.
+search|Search versions|Искать по версиям
+save|Save version|Сохранить версию
+copy|Open as a copy|Открыть копию
+download|Save .deck copy…|Сохранить копию .deck…
+rename|Edit details|Изменить описание
+delete|Delete version|Удалить версию
+deleteConfirm|Delete this saved version from this device? Your open deck and saved files will be kept.|Удалить эту версию с устройства? Открытая презентация и файлы на диске сохранятся.
+restore|Restore this version|Восстановить версию
+restoreConfirm|Stage will keep a copy of the current deck in version history and restore this version in the current tab. Undo history will restart.|Stage сохранит текущую презентацию в истории версий и восстановит выбранную версию в этой вкладке. История отмен начнётся заново.
+before|Before restoring|До восстановления
+busy|Saving a copy with media…|Сохраняю копию с медиа…
+loading|Opening…|Открываю…
+storage|On this Mac, including media and presenter notes|На этом Mac, вместе с медиа и заметками докладчика
+description|Name a snapshot and return to it later. The deck file stays as it is.|Дайте имя версии и возвращайтесь к ней в любой момент. Файл на диске останется без изменений.
+changed|The document changed while preparing a copy. Try again.|Документ изменился во время подготовки копии. Попробуйте ещё раз.
+unavailable|This version is no longer available.|Эта версия больше недоступна.
+slides|Slides|Слайды
+draft|Untitled version|Версия без названия
+keep|Keep automatic versions|Сохранять автоматические версии
+auto|Automatic|Автоматическая
+policy|Keep the latest 10 automatic versions, around 10 minutes apart when there are changes. Named versions are always kept.|Последние 10 автоматических версий сохраняются с интервалом примерно 10 минут, если были правки. Именованные версии хранятся до удаления.

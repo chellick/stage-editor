@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+ <defs>
+   <linearGradient id="t" x1="120" y1="112" x2="906" y2="910" gradientUnits="userSpaceOnUse">
+     <stop stop-color="#ff9952"/><stop offset=".46" stop-color="#f76322"/><stop offset="1" stop-color="#e93b12"/>
+   </linearGradient>
+   <linearGradient id="s" x1="381" y1="329" x2="727" y2="715" gradientUnits="userSpaceOnUse">
+     <stop stop-color="#fff"/><stop offset="1" stop-color="#fff5ec"/>
+   </linearGradient>
+   <filter id="shadow" x="-35%" y="-35%" width="180%" height="190%">
+     <feDropShadow dx="0" dy="13" stdDeviation="13" flood-color="#57301b" flood-opacity=".28"/>
+   </filter>
+   <filter id="shade" x="-35%" y="-35%" width="180%" height="190%">
+     <feDropShadow dx="0" dy="18" stdDeviation="26" flood-color="#ac2607" flood-opacity=".42"/>
+   </filter>
+ </defs>
+ <g filter="url(#shadow)">
+   <path d="M512 100C711 100 811 100 868 157C924 213 924 313 924 512C924 711 924 811 868 867C811 924 711 924 512 924C313 924 213 924 156 867C100 811 100 711 100 512C100 313 100 213 156 157C213 100 313 100 512 100Z" fill="url(#t)" stroke="#ffb88c" stroke-opacity=".6" stroke-width="4"/>
+ </g>
+ <g filter="url(#shade)">
+   <rect x="208" y="346" width="370" height="329" rx="59" fill="#ffb386" transform="rotate(-12 393 510)"/>
+   <rect x="266" y="317" width="397" height="393" rx="62" fill="#ffdbbf" transform="rotate(-6 465 513)"/>
+   <rect x="335" y="289" width="482" height="446" rx="76" fill="url(#s)"/>
+ </g>
+ <path d="M526 419C512 410 495 420 495 437L495 589C495 607 514 616 528 607L659 532C674 523 674 503 659 494Z" fill="#fa5b20"/>
+</svg>

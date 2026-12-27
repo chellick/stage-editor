@@ -1,0 +1,31 @@
+<!doctype html>
+<meta charset="UTF-8">
+<style>
+body{margin:18px 16px;font:12px system-ui;color:#222}
+section{display:flex;justify-content:space-between;margin-top:12px}
+h1{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+small{font-size:10px;color:#777}
+button{color:white;background:#2c2c2c;border:0;border-radius:6px;padding:8px 14px;margin-top:15px;width:100%;font:inherit}
+</style>
+<small id="hint">REPEATER</small>
+<h1 id="slide"></h1>
+<section><span>Layers</span><strong id="layers"></strong></section>
+<section><span>Selected</span><strong id="selected"></strong></section>
+<section><span>Edits</span><strong id="edits"></strong></section>
+<button id="grid">Repeat selection</button>
+<script>
+const send = type => parent.postMessage({ pluginMessage:{ type } }, '*')
+onmessage = event => {
+  const values = event.data.pluginMessage
+  if (!values) return
+  const byId = id => document.getElementById(id)
+  if (values.ru) {
+    document.querySelectorAll('span').forEach((el,i) => el.textContent = ['Слои','Выбрано','Правки'][i])
+    byId('grid').textContent = 'Сетка копий'
+  }
+  for(const key of ['slide','layers','selected','edits']) byId(key).textContent = values[key]
+  byId('hint').textContent = 'REPEATER    /    ' + values.closed
+}
+document.getElementById('grid').onclick = () => send('grid')
+send('init')
+</script>

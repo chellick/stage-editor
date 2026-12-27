@@ -1,0 +1,15 @@
+{
+  "choose": ".fig에서 프로토타입…",
+  "heading": "프로토타입 삽입",
+  "description": "Choose a starting frame. Only linked screens are saved in the presentation. External links, variables and conditions are skipped.",
+  "start": "시작 프레임",
+  "embed": "삽입",
+  "replace": ".fig에서 교체…",
+  "frames": "화면",
+  "actions": "상호작용",
+  "hints": "핫스팟 표시",
+  "error": "Couldn’t open this prototype. Choose a local .fig file with visible frames.",
+  "limited": "This flow is too large. Choose a smaller file or flow. Limits are 128 MiB source, 80 screens, 512 interactions and 64 MiB in images.",
+  "loading": "화면 준비 중…",
+  "static": "No supported interactions on this frame. You can embed it as a static preview."
+}

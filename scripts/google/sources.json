@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "edunswactcursive",
+    "family": "Edu NSW ACT Cursive",
+    "category": "HANDWRITING",
+    "url": "https://fonts.google.com/download/list?family=Edu%20NSW%20ACT%20Cursive",
+    "files": {
+      "EduNSWACTCursive-VariableFont_wght.ttf": {
+        "url": "https://fonts.gstatic.com/s/edunswactcursive/v3/xn78YGUw02PnIPEjskHSG_2fCaz9DzhQd8_v3bT4Ycc.ttf",
+        "sha256": "d524992fd4578f9f0ceee27f17af1f451d5542ac45e9958aee6b6844253ed215"
+      }
+    }
+  },
+  {
+    "slug": "edunswacthandpre",
+    "family": "Edu NSW ACT Hand Pre",
+    "category": "HANDWRITING",
+    "url": "https://fonts.google.com/download/list?family=Edu%20NSW%20ACT%20Hand%20Pre",
+    "files": {
+      "EduNSWACTHandPre-VariableFont_wght.ttf": {
+        "url": "https://fonts.gstatic.com/s/edunswacthandpre/v3/kmKiZrI-ExGJWUmupHwGgw6Qw4svl-MsLjYwI8Gcw6Oi.ttf",
+        "sha256": "8a142060b068402a06ca6dc702be291023dffb159ed2b41351b8a902c2d73056"
+      }
+    }
+  },
+  {
+    "slug": "eduqldhand",
+    "family": "Edu QLD Hand",
+    "category": "HANDWRITING",
+    "url": "https://fonts.google.com/download/list?family=Edu%20QLD%20Hand",
+    "files": {
+      "EduQLDHand-VariableFont_wght.ttf": {
+        "url": "https://fonts.gstatic.com/s/eduqldhand/v3/d6lPkaOkTtjy2QhuzWtup1rM1_JgjmRpOA.ttf",
+        "sha256": "4720fc2894c88d99c0c27a438e6a5073d1d6c15fd0acfb997f57a714f91588f4"
+      }
+    }
+  },
+  {
+    "slug": "edusahand",
+    "family": "Edu SA Hand",
+    "category": "HANDWRITING",
+    "url": "https://fonts.google.com/download/list?family=Edu%20SA%20Hand",
+    "files": {
+      "EduSAHand-VariableFont_wght.ttf": {
+        "url": "https://fonts.gstatic.com/s/edusahand/v3/mem6YaOmw37C-ogAJfd7Np0ef8xkA76a.ttf",
+        "sha256": "8434fa889e69b8ca9f7934186ba50cfc81204d20d58ff7108691b74ee633e419"
+      }
+    }
+  },
+  {
+    "slug": "eduvicwanthand",
+    "family": "Edu VIC WA NT Hand",
+    "category": "HANDWRITING",
+    "url": "https://fonts.google.com/download/list?family=Edu%20VIC%20WA%20NT%20Hand",
+    "files": {
+      "EduVICWANTHand-VariableFont_wght.ttf": {
+        "url": "https://fonts.gstatic.com/s/eduvicwanthand/v3/UcC73EsnIXnOaZKmY1Ry0wZjP9YVRBcq0pj6eUcpng.ttf",
+        "sha256": "1271df70dc46250bb149addfcc549c8944f76cb60a5018e3702034240b7242c1"
+      }
+    }
+  },
+  {
+    "slug": "eduvicwanthandpre",
+    "family": "Edu VIC WA NT Hand Pre",
+    "category": "HANDWRITING",
+    "url": "https://fonts.google.com/download/list?family=Edu%20VIC%20WA%20NT%20Hand%20Pre",
+    "files": {
+      "EduVICWANTHandPre-VariableFont_wght.ttf": {
+        "url": "https://fonts.gstatic.com/s/eduvicwanthandpre/v3/neIazDmioZxjkInM_tLHFudmcN2Uxxc-9Vnv4Y0Eeru2dGg.ttf",
+        "sha256": "fcd5855d5d8e9bb17c3752a7ad582d1180844c71f23858ffc288f9c88a3562fe"
+      }
+    }
+  },
+  {
+    "slug": "kumaroneoutline",
+    "family": "Kumar One Outline",
+    "category": "DISPLAY",
+    "url": "https://fonts.google.com/download/list?family=Kumar%20One%20Outline",
+    "files": {
+      "KumarOneOutline-Regular.ttf": {
+        "url": "https://fonts.gstatic.com/s/kumaroneoutline/v20/Noao6VH62pyLP0fsrZ-v18wlUEcX9zDwRQu8EGKF.ttf",
+        "sha256": "45c049f9c9aa907fb77ad475e314719f1dafbb0962da71a5f15eea5d3b987008"
+      }
+    }
+  },
+  {
+    "slug": "mplusrounded1c",
+    "family": "M PLUS Rounded 1c",
+    "category": "SANS_SERIF",
+    "url": "https://fonts.google.com/download/list?family=M%20PLUS%20Rounded%201c",
+    "files": {
+      "MPLUSRounded1c-Thin.ttf": {
+        "url": "https://fonts.gstatic.com/s/mplusrounded1c/v22/VdGCAYIAV6gnpUpoWwNkYvrugw9RuM3ixLsg6-av1x0.ttf",
+        "sha256": "db020eaf0d07bbc3794d5f42e717f3c8fcc4a85b7d0028d4fc9fd541a7e295c8"
+      },
+      "MPLUSRounded1c-Light.ttf": {
+        "url": "https://fonts.gstatic.com/s/mplusrounded1c/v22/VdGBAYIAV6gnpUpoWwNkYvrugw9RuM0q5psKxeqmzgRK.ttf",
+        "sha256": "41a865b12cfe967ec4819e952bfb43e6d296dcdd0674063e6a35fea275e5935e"
+      },
+      "MPLUSRounded1c-Regular.ttf": {
+        "url": "https://fonts.gstatic.com/s/mplusrounded1c/v22/VdGEAYIAV6gnpUpoWwNkYvrugw9RuPWGzr8C7vav.ttf",
+        "sha256": "20675c35244fe1d0f142c91b13761bbb0cfb4f47e584206ecf07e12cc70fb7db"
+      },
+      "MPLUSRounded1c-Medium.ttf": {
+        "url": "https://fonts.gstatic.com/s/mplusrounded1c/v22/VdGBAYIAV6gnpUpoWwNkYvrugw9RuM1y55sKxeqmzgRK.ttf",
+        "sha256": "eb0a4d475a4d9c0438b11c3d58f302fe465e15b570132569b2d4dc12617b3309"
+      },
+      "MPLUSRounded1c-Bold.ttf": {
+        "url": "https://fonts.gstatic.com/s/mplusrounded1c/v22/VdGBAYIAV6gnpUpoWwNkYvrugw9RuM064ZsKxeqmzgRK.ttf",
+        "sha256": "7cc22dbfebb98959d01f4dd86efcb8283ee9754319bfecb03e222ccfa82c65fb"
+      },
+      "MPLUSRounded1c-ExtraBold.ttf": {
+        "url": "https://fonts.gstatic.com/s/mplusrounded1c/v22/VdGBAYIAV6gnpUpoWwNkYvrugw9RuM0m4psKxeqmzgRK.ttf",
+        "sha256": "c230a2d30c13324e51057071cd335f99d43bcb99ff6b1816a9455d1a86e13f39"
+      },
+      "MPLUSRounded1c-Black.ttf": {
+        "url": "https://fonts.gstatic.com/s/mplusrounded1c/v22/VdGBAYIAV6gnpUpoWwNkYvrugw9RuM0C45sKxeqmzgRK.ttf",
+        "sha256": "90aa76fcfd9fe49a615c7c0475a545be91cc41e13ba9e41fe83441ff9c5604df"
+      }
+    }
+  },
+  {
+    "slug": "playwritenzbasicguides",
+    "family": "Playwrite NZ Basic Guides",
+    "category": "HANDWRITING",
+    "url": "https://fonts.google.com/download/list?family=Playwrite%20NZ%20Basic%20Guides",
+    "files": {
+      "PlaywriteNZBasicGuides-Regular.ttf": {
+        "url": "https://fonts.gstatic.com/s/playwritenzbasicguides/v1/R70Ijzkdl_2TLaCpQB6Y1nC0FVKKJvaZ2hDyljkrmGCAdZNU-YI.ttf",
+        "sha256": "cafc998d981fef4f0a0ae6c4fed532eeb8c18ab350a1e201fce28f807b28ed80"
+      }
+    }
+  },
+  {
+    "slug": "tinos",
+    "family": "Tinos",
+    "category": "SERIF",
+    "url": "https://fonts.google.com/download/list?family=Tinos",
+    "files": {
+      "Tinos-Regular.ttf": {
+        "url": "https://fonts.gstatic.com/s/tinos/v26/buE4poGnedXvwgX8dGVh8TI-.ttf",
+        "sha256": "924ef269e73da94c1803ff68877f5d998dd16605c5ffad82ee181034f8a1fffe"
+      },
+      "Tinos-Italic.ttf": {
+        "url": "https://fonts.gstatic.com/s/tinos/v26/buE2poGnedXvwjX-fmFD9CI-4NU.ttf",
+        "sha256": "4a52de5bcf70e37bd71949f8a85302b75795a1943aedffbbee4f2db7744e1c81"
+      },
+      "Tinos-Bold.ttf": {
+        "url": "https://fonts.gstatic.com/s/tinos/v26/buE1poGnedXvwj1AW0Fp2i43-cxL.ttf",
+        "sha256": "576a19b5dc026cafe6ae8fde4c849588dae6475cf5d912cebdf2827388c43ad9"
+      },
+      "Tinos-BoldItalic.ttf": {
+        "url": "https://fonts.gstatic.com/s/tinos/v26/buEzpoGnedXvwjX-Rt1s0CoV_NxLeiw.ttf",
+        "sha256": "10c90ef7896d758923c06a1485d7824cdb457466da0bf7d42f81c5228931281b"
+      }
+    }
+  }
+]

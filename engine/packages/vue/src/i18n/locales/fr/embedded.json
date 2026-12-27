@@ -1,0 +1,15 @@
+{
+  "choose": "Prototype depuis .fig…",
+  "heading": "Intégrer un prototype",
+  "description": "Choose a starting frame. Only linked screens are saved in the presentation. External links, variables and conditions are skipped.",
+  "start": "Cadre de départ",
+  "embed": "Intégrer",
+  "replace": "Remplacer depuis .fig…",
+  "frames": "Écrans",
+  "actions": "Interactions",
+  "hints": "Afficher les zones actives",
+  "error": "Couldn’t open this prototype. Choose a local .fig file with visible frames.",
+  "limited": "This flow is too large. Choose a smaller file or flow. Limits are 128 MiB source, 80 screens, 512 interactions and 64 MiB in images.",
+  "loading": "Préparation des écrans…",
+  "static": "No supported interactions on this frame. You can embed it as a static preview."
+}

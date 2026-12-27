@@ -1,0 +1,76 @@
+'use strict'
+const {copyFileSync,mkdtempSync,statSync}=require('node:fs')
+const path=require('node:path')
+const assert=require('node:assert/strict')
+const {launch,tmp,root}=require('./harness.cjs')
+const {setTimeout:delay}=require('node:timers/promises')
+async function run(){
+ const dir=mkdtempSync(path.join(tmp,'recent-'))
+ const one=path.join(dir,'Орбита.deck')
+ const two=path.join(dir,'Orbit review.deck')
+ copyFileSync(path.join(root,'engine/public/Orbit.deck'),one)
+ let profile
+ for(const pass of [1,2]){
+   const h=await launch({profile,name:'home-'+pass,locale:process.argv.includes('--ru')?'ru':'en-US',packaged:process.argv.includes('--release')})
+   profile=h.profile
+   const {win,id,app,shot,errors,network,finish,menu,openFile,saveTo}=h
+   const cards=win.locator('[data-recent-key]')
+   const waitCount=n=>win.waitForFunction(count=>document.querySelectorAll('[data-recent-key]').length===count,n)
+   const loaded=()=>win.waitForFunction(()=>document.querySelectorAll('[data-slide-id]').length===6)
+   const home=()=>win.locator('[data-test-id=stage-bar] [role=tab]').first().click()
+   try{
+     win.setDefaultTimeout(5800)
+     await app.evaluate(({app,BrowserWindow})=>{app.addRecentDocument=()=>{};BrowserWindow.getAllWindows()[0].setContentSize(1320,900)})
+     await id('deck-tools').waitFor({timeout:18000})
+     if(pass===1){
+       await openFile(one)
+       await loaded()
+       await delay(350)
+       const field=id('slide-notes-field')
+       await field.fill('Review 2')
+       await field.blur()
+       await saveTo(two)
+       await menu('Save as…')
+       for(let i=0;i<60&&!statSync(two,{throwIfNoEntry:false})?.size;i++)await delay(60)
+       await delay(320)
+       await home()
+       await waitCount(2)
+       await win.waitForFunction(()=>Array.from(document.querySelectorAll('[data-test-id=recent-cover]')).filter(img=>img.naturalWidth===600).length===2)
+       await id('recent-star').click()
+       await shot('stage-home-grid')
+       await id('home-search').fill('ОРБИТ')
+       await waitCount(1)
+       assert.match(await cards.first().innerText(),/Орбита/)
+       await id('home-search').fill(path.basename(dir))
+       await waitCount(2)
+       await id('home-starred').click()
+       await waitCount(1)
+       assert.match(await cards.first().innerText(),/Orbit review/)
+       await id('home-list').click()
+       await id('home-sort').selectOption('folder')
+       await shot('stage-home-list')
+     }else{
+       await home()
+       await waitCount(2)
+       assert.equal(await id('home-sort').inputValue(),'folder')
+       await id('home-starred').click()
+       await waitCount(1)
+       await id('recent-open').click()
+       await loaded()
+       await win.waitForFunction(()=>document.querySelector('[data-test-id=slide-notes-field]')?.value==='Review 2')
+       await home()
+       await waitCount(2)
+       await id('home-grid').click()
+       await cards.first().hover()
+       await id('recent-forget').click()
+       await waitCount(1)
+       assert(statSync(two).size>5000000)
+       assert(statSync(one).size>5000000)
+     }
+     console.log('Home',pass,'cards, previews, filter, star, sort, reload and file safety')
+     assert.equal(errors.length,0);assert.equal(network.length,0)
+   }catch(error){await shot('home-error');console.log((await win.locator('body').innerText()).slice(-400));throw error}
+   finally{await finish()}
+ }
+}
+run().catch(error=>{console.error(error);process.exitCode=1})

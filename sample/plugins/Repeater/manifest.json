@@ -1,0 +1,35 @@
+{
+  "name": "Repeater",
+  "api": "1.0.0",
+  "editorType": [
+    "slides"
+  ],
+  "main": "code.js",
+  "ui": {
+    "main": "grid.html",
+    "summary": "summary.html"
+  },
+  "menu": [
+    {
+      "name": "Repeat selection",
+      "command": "repeat"
+    },
+    {
+      "separator": true
+    },
+    {
+      "name": "Inspect",
+      "menu": [
+        {
+          "name": "Slide summary",
+          "command": "summary"
+        }
+      ]
+    }
+  ],
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}

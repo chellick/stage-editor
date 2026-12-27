@@ -1,0 +1,8 @@
+# Source from the project root for development. The installed app needs no tools.
+export STAGE_ROOT="$PWD"
+export PATH="$STAGE_ROOT/.tools/bin:$PATH"
+export BUN_INSTALL_CACHE_DIR="$STAGE_ROOT/.work/bun-cache"
+export XDG_CACHE_HOME="$STAGE_ROOT/.work/xdg-cache"
+export BUN_INSTALL="$STAGE_ROOT/.tools"
+export npm_config_cache="$STAGE_ROOT/.work/npm-cache"
+export electron_config_cache="$STAGE_ROOT/.work/electron-cache"

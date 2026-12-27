@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; worker-src blob:; img-src blob:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Формулы · Stage</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--line:#39393c;--orange:#ff632d;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#f5f5f5;background:#18181a}
+body{margin:0}
+main{width:min(1120px,96%);margin:0 auto 30px}
+header,.row,.tools,.mark,.legend,.bar{display:flex;align-items:center;gap:12px}
+header{height:82px;justify-content:space-between}
+.mark{font-weight:600;font-size:18px;letter-spacing:-.4px}
+.mark i{background:var(--orange);color:white;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;font:24px Georgia,serif}
+.mark span{color:#99999f;font-size:15px;letter-spacing:0;font-weight:450}
+button,select,input{font:inherit;font-size:13px;border:1px solid var(--line);border-radius:8px;color:inherit;background:#303033;padding:9px 13px;min-width:0}
+button,select,input[type=color]{cursor:pointer}
+button:disabled{opacity:.42;cursor:default}
+button:hover:enabled,select:hover{background:#414145}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #729afe;outline-offset:-2px}
+.primary{color:white;background:#e64b12;border-color:transparent;font-weight:600}
+.primary:hover:enabled{background:#ff632d}
+article{border:1px solid var(--line);border-radius:17px;background:#232325;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) 276px}
+.workspace{display:flex;flex-direction:column;min-width:0}
+#preview{min-height:290px;height:clamp(290px,44vh,490px);background:#fff;position:relative;display:grid;place-items:center;overflow:hidden;padding:44px 30px}
+#preview.dark{background:#131317}
+#preview img{position:absolute;max-width:calc(100% - 60px);max-height:calc(100% - 90px);object-fit:contain}
+#theme{position:absolute;top:14px;right:14px;padding:4px 10px;background:transparent;font-size:21px;color:#818188;border-color:#80808044}
+#status{color:#bf481a;overflow-wrap:anywhere;max-width:100%;text-align:center}
+.dark #status{color:#ffa082}
+#dimensions{position:absolute;bottom:15px;left:18px;font:12px ui-monospace,monospace;color:#82828d}
+.bar{padding:9px 12px;border-block:1px solid var(--line);gap:3px;flex-wrap:wrap}
+.bar button,.symbols button{background:transparent;font:18px Georgia,"Times New Roman",serif;height:34px;padding:0 10px;border:0}
+.bar button:hover,.symbols button:hover{background:#414145}
+.bar span{margin-left:auto;font:12px ui-monospace,monospace;color:#b9b9be;padding-right:6px}
+textarea{background:#212124;border:none;padding:22px;font:16px/1.6 ui-monospace,"SF Mono",Menlo,monospace;color:#fff;resize:vertical;min-height:165px;flex:1}
+aside{border-left:1px solid var(--line);padding:22px 18px;display:flex;flex-direction:column;gap:22px}
+aside label{display:grid;gap:9px;font-size:13px;color:#bdbdc4}
+aside label select,aside label input{color:white;width:100%}
+.row{justify-content:space-between}
+.row label{flex:1}
+input[type=color]{width:40px;height:38px;padding:3px;background:none;border:none}
+.color{padding:0 5px;display:flex;align-items:center;gap:2px;border:1px solid var(--line);border-radius:8px;background:#303033}
+.color input:last-child{padding:8px 0;border:none;text-transform:uppercase}
+.symbols{display:grid;grid-template-columns:repeat(8,1fr);row-gap:5px;border-block:1px solid var(--line);padding:14px 0}
+.symbols button{padding:0}
+.legend{color:#94949e;font:12px ui-monospace,monospace;margin-top:auto;justify-content:space-between}
+#reset{padding:6px 9px;border:none;background:transparent;color:#c5c5ce}
+@media(max-width:780px){
+main{width:94%}header{height:auto;min-height:74px;flex-wrap:wrap;padding:14px 0;gap:10px}
+.mark span,.bar span{display:none}.mark{font-size:16px}.tools{gap:6px}.tools button{padding:9px;font-size:12px}
+article{display:flex;flex-direction:column}aside{border:none;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:14px}
+.symbols,.row{grid-column:span 2}.legend{display:none}#preview{height:30vh;min-height:185px}.bar{padding:5px;justify-content:space-evenly;gap:0}.bar button{font-size:16px;padding:0 5px}textarea{min-height:116px;font-size:14px;padding:14px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="mark"><i>Σ</i> Stage <span>/ &nbsp;Формулы</span></div>
+  <div class="tools"><button id="copy" disabled>Копировать SVG</button><button class="primary" id="save" disabled>Скачать SVG</button></div>
+</header>
+<article>
+  <div class="workspace">
+    <div id="preview"><img id="image" alt="Формула" hidden><span id="status" role="status"></span><span id="dimensions"></span><button id="theme" title="Фон предпросмотра" aria-label="Фон предпросмотра">◐</button></div>
+    <div class="bar" id="bar"></div>
+    <textarea id="code" spellcheck="false" maxlength="6000" aria-label="LaTeX" placeholder="\frac{a}{b}" autocapitalize="off" autocomplete="off"></textarea>
+  </div>
+  <aside>
+    <label>Примеры<select id="examples"><option value="" disabled>Своя формула</option></select></label>
+    <div class="row"><label>Размер, px<input type="number" min="8" max="400" value="64" id="size"></label>
+    <label>Цвет<div class="color"><input type="color" aria-label="Палитра" id="ink" value="#18181c"><input id="hex" maxlength="7" aria-label="HEX" value="18181C" spellcheck="false"></div></label></div>
+    <label>Стиль<select id="style"><option value="display">Отдельная формула</option><option value="inline">В строке</option></select></label>
+    <div class="symbols" id="symbols"></div>
+    <div class="legend">TeX → SVG <button id="reset">Очистить</button></div>
+  </aside>
+</article>
+</main>
+<script>
+'use strict'
+const {insertions,examples,symbols,labels}=/*STAGE_LIBRARY*/
+const workerSource=/*STAGE_WORKER*/
+const el=id=>document.getElementById(id)
+const code=el('code'),ink=el('ink'),hex=el('hex'),image=el('image'),save=el('save'),copy=el('copy')
+const workerURL=URL.createObjectURL(new Blob([workerSource],{type:'text/javascript'}))
+let version=0,worker,task,deadline,picture,svg
+function clearPicture(){
+ if(picture)URL.revokeObjectURL(picture)
+ picture=undefined;image.hidden=true;el('dimensions').textContent=''
+}
+function fail(reason){
+ clearTimeout(deadline);clearPicture()
+ el('status').textContent=labels[reason]||reason||labels.texError
+}
+function stop(){clearTimeout(deadline);worker?.terminate();worker=undefined;deadline=undefined}
+function render(){
+ const id=++version
+ clearTimeout(task);if(deadline)stop()
+ copy.disabled=save.disabled=true
+ copy.textContent=labels.texCopy
+ el('status').textContent=''
+ el('examples').value=examples.find(([,value])=>value===code.value)?.[0]??''
+ const options={text:code.value,display:el('style').value==='display',ink:ink.value,size:Number(el('size').value)}
+ if(!options.text.trim()){clearPicture();return}
+ if(!Number.isInteger(options.size)||options.size<8||options.size>400)return fail('texLimitError')
+ task=setTimeout(()=>{
+   worker??=new Worker(workerURL)
+   worker.onmessage=({data})=>{
+     if(data.id!==version)return
+     clearTimeout(deadline);deadline=undefined
+     if(!data.art)return fail(({glyph:'texGlyph',limits:'texLimitError',empty:'texEmpty',unsupported:'texError'})[data.error]||data.error)
+     clearPicture()
+     const {w,h}=data.art
+     svg=data.art.svg
+     picture=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
+     image.src=picture;image.style.width=w+'px';image.style.height=h+'px';image.hidden=false
+     el('dimensions').textContent=Math.round(w)+' × '+Math.round(h)+' px'
+     copy.disabled=save.disabled=false
+   }
+   worker.onerror=()=>{stop();fail('texOffline')}
+   deadline=setTimeout(()=>{stop();fail('texLimitError')},3500)
+   worker.postMessage({id,options})
+ },75)
+}
+function add(parent,name,label,template){
+ const b=document.createElement('button')
+ b.textContent=label;b.title=name;b.setAttribute('aria-label',name)
+ b.onmousedown=e=>e.preventDefault()
+ b.onclick=()=>{
+  const [before,sample='',after='']=template.split('¦')
+  const start=code.selectionStart,end=code.selectionEnd
+  const selected=code.value.slice(start,end)
+  const value=before+(sample?(selected||sample):'')+after
+  if(code.value.length-end+start+value.length>6000)return
+  code.setRangeText(value,start,end,'end');code.focus()
+  if(sample&&!selected)code.setSelectionRange(start+before.length,start+before.length+sample.length)
+  render()
+ }
+ el(parent).append(b)
+}
+for(const [name,value] of examples)el('examples').add(new Option(labels[name],name))
+for(const [name,symbol,value] of insertions)add('bar',labels[name],symbol,value)
+const badge=document.createElement('span');badge.textContent='LaTeX';el('bar').append(badge)
+for(const [symbol,cmd] of symbols)add('symbols','\\'+cmd,symbol,'\\'+cmd+' ')
+function fill(text){code.value=text;code.focus();code.select();render()}
+el('examples').onchange=e=>fill(examples.find(([name])=>name===e.target.value)[1])
+el('theme').onclick=()=>el('preview').classList.toggle('dark')
+el('reset').onclick=()=>fill('')
+ink.oninput=()=>{
+ hex.value=ink.value.slice(1).toUpperCase()
+ const [r,g,b]=hex.value.match(/../g).map(v=>parseInt(v,16))
+ el('preview').classList.toggle('dark',.2126*r+.7152*g+.0722*b>140)
+ render()
+}
+hex.onchange=()=>{
+ const color=hex.value.replace(/^#/,'')
+ if(/^[0-9a-f]{6}$/i.test(color))ink.value='#'+color
+ ink.oninput()
+}
+code.oninput=el('size').oninput=el('style').onchange=render
+save.onclick=()=>{
+ const a=document.createElement('a')
+ a.href=picture;a.download='Formula.svg';a.click()
+}
+copy.onclick=async()=>{
+ try{await navigator.clipboard.writeText(svg);copy.textContent='Скопировано'}
+ catch{const box=document.createElement('textarea');box.value=svg;document.body.append(box);box.select();const ok=document.execCommand('copy');box.remove();copy.textContent=ok?'Скопировано':'Скачайте SVG'}
+}
+fill(examples[0][1])
+</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+newPlugin|New plugin|Создать плагин
+untitled|Untitled plugin|Новый плагин
+installed|On this Mac|На этом Mac
+builtins|Built in|Встроенные
+edit|Edit plugin|Редактировать плагин
+name|Plugin name|Название плагина
+editor|Plugin editor|Редактор плагинов
+importPlugin|Import…|Импортировать…
+exportPlugin|Export ZIP|Экспорт ZIP
+hint|Run locally with access to this document. Review unfamiliar code before running it.|Код выполняется локально с доступом к этому документу. Перед запуском проверьте незнакомый код.
+empty|Use the editor or import JS, TS, or a ZIP with manifest.json.|Напишите код здесь или выберите файл JS, TS или ZIP с manifest.json.
+example|Example|Пример
+blank|Empty plugin|Пустой плагин
+ribbon|Chapter marker|Метка раздела
+cleanup|Text replacement|Замена текста
+interface|Color mixer with UI|Подбор цвета с интерфейсом
+save|Save|Сохранить
+saved|Saved on this Mac|Сохранено на этом Mac
+run|Run|Запустить
+running|Running…|Выполняется…
+ok|Finished|Готово
+timeout|The plugin exceeded its time limit. Its changes were rolled back.|Плагин превысил лимит времени. Его изменения отменены.
+notInstalled|Run a plugin first.|Сначала запустите любой плагин.
+remove|Delete plugin|Удалить плагин
+confirm|Delete permanently|Удалить навсегда
+error|Plugin error|Ошибка плагина
+console|Console|Консоль
+noOutput|Run your script to see logs and errors here.|Запустите код, чтобы увидеть сообщения и ошибки.
+duplicate|Duplicate|Создать копию
+help|Plugin API|API плагинов
+sizeError|Select a JS, TS or ZIP plugin smaller than 8 MB.|Выберите файл JS, TS или ZIP с плагином до 8 МБ.
+invalid|Cannot read this plugin. Check manifest.json, its JS or TS file and any HTML panels.|Не удалось прочитать плагин. Проверьте manifest.json, файлы JS или TS и HTML-панели.
+entry|Local scripts can use figma, stage, console, __html__ and async functions. Each run can be undone in one step.|Скриптам доступны figma, stage, console, __html__ и асинхронные функции. Каждый запуск отменяется одним действием.
+access|Only the editor API and the plugin's own local storage are available. Plugins cannot open files or make network requests.|Плагинам доступны API редактора и собственное локальное хранилище. Прямого доступа к файлам и сети нет.
+inspector|Selection inspector|Свойства выделения
+minimize|Minimize panel|Свернуть панель
+expand|Expand panel|Развернуть панель
+resize|Resize panel|Изменить размер панели
+resetPosition|Reset panel position|Вернуть панель в центр
+menu|Commands|Команды
+command|Command|Команда
+folder|Open plugin folder|Папка плагина
+project|Select a plugin folder with a manifest and a JS or TS file.|Выберите папку с манифестом и файлом JS или TS.
+recent|Run last plugin|Повторить запуск плагина
+draft|Unpublished drafts|Черновики плагинов
+discardDraft|Delete draft|Удалить черновик
+resume|Continue editing|Продолжить редактирование
+recovered|Draft saved locally|Черновик сохранён на устройстве
+savedChanges|No unsaved changes|Все правки сохранены
+menuFiles|Plugin files|Файлы плагина
+extra|Panel|Панель
+code|Source|Код
+switchPanel|Open a panel file|Выбрать файл панели
+find|Search plugins or commands|Найти плагин или команду
+noMatches|No matching plugins.|Плагины не найдены.
+paramTitle|Inputs|Параметры
+paramOptional|Optional|Необязательно
+paramNext|Next|Далее
+paramBack|Back|Назад
+paramSkip|Skip|Пропустить
+paramNoArgs|Run without values|Запустить без значений
+paramPlaceholder|Search or enter a value|Найти или ввести значение
+paramPick|Choose a file|Выбрать файл
+paramPrivacy|Only the chosen file is available to this plugin for this run.|Плагину доступен только выбранный файл на время запуска.
+paramRequired|Choose a suggestion to continue.|Чтобы продолжить, выберите вариант из списка.
+paramInvalid|Check the parameters in the JSON file.|Проверьте параметры в JSON.
+paramEmpty|No matches|Ничего не найдено
+paramHint|Configure inputs for the selected command. Use stageType for a local file.|Параметры выбранной команды. Для локального файла укажите stageType.
+showcase|Clip with a caption|Ролик с подписью
+
+dropHere|Drop images here or choose files|Перетащите картинки или выберите файлы
+dropOnCanvas|Send images dropped on the slide to this plugin|Передавать плагину картинки, брошенные на слайд
+dropLarge|Choose up to 8 images or SVG files, up to 4 MB total.|Выберите до 8 картинок или SVG общим размером до 4 МБ.
+dropFiles|Drop images on the slide|Перетащите картинки на слайд
+dropMissing|Place the pointer over the active slide.|Перенесите указатель на активный слайд.
+dropAccess|Only images dropped here are shared with the plugin. Canvas drops are off by default.|Плагину доступны только картинки, которые вы сюда перенесёте. Перехват со слайда по умолчанию выключен.
+
+sourceLanguage|Script language|Язык скрипта
+tsTitle|TypeScript is compiled locally. Only syntax is checked. Bundle external dependencies first.|TypeScript собирается локально. Проверяется только синтаксис. Внешние зависимости нужно собрать заранее.
+tsSize|The TypeScript source is limited to 1,000,000 characters.|Размер исходника TypeScript ограничен миллионом символов.
+tsModules|Compile imports and exports into a single JS file before running. Importing types only is supported.|Для импортов и экспортов соберите один JS-файл заранее. Импорт только типов поддерживается.
+tsError|Cannot compile this script.|Не удалось собрать скрипт.
+tsTimeout|Compiling the script took too long.|Превышено время сборки скрипта.

@@ -1,0 +1,79 @@
+chart|Chart|Диаграмма
+table|Table|Таблица
+addChart|Insert chart|Вставить диаграмму
+addTable|Insert table|Вставить таблицу
+column|Column|Столбчатая
+bar|Bar|Полосовая
+line|Line|Линейная
+area|Area|С областями
+pie|Pie|Круговая
+donut|Donut|Кольцевая
+edit|Edit data|Изменить данные
+grid|Data|Данные
+paste|Paste text|Вставить текст
+rawHint|Paste columns separated by tabs, commas or semicolons.|Вставьте столбцы, разделённые табуляцией, запятой или точкой с запятой.
+title|Chart title|Заголовок диаграммы
+sheet|Worksheet|Лист
+fontSize|Text size|Размер текста
+data|Data series|Ряды данных
+style|Style|Стиль
+color|Heading color|Цвет заголовка
+header|Header row|Строка заголовка
+banded|Alternating rows|Чередование строк
+rule|Borders|Границы
+all|All|Все
+horizontal|Horizontal|По горизонтали
+none|None|Нет
+align|Alignment|Выравнивание
+auto|Auto|Авто
+left|Left|По левому краю
+center|Center|По центру
+right|Right|По правому краю
+custom|Keep cell styling|Сохранить оформление ячеек
+fit|Fit to frame|Подогнать под фрейм
+detach|Detach as layers|Преобразовать в слои
+detachHint|Turns the contents into independently editable layers.|Преобразует содержимое в отдельные редактируемые слои.
+open|Import CSV or Excel|Импорт CSV или Excel
+fileHint|Select an .xlsx, .csv or .tsv file|Выберите файл .xlsx, .csv или .tsv
+range|Cell range|Диапазон ячеек
+selectRange|Use range|Взять диапазон
+rows|Rows|Строки
+columns|Columns|Столбцы
+addRow|Add row|Добавить строку
+addColumn|Add column|Добавить столбец
+removeRow|Remove row|Удалить строку
+removeColumn|Remove column|Удалить столбец
+moveUp|Move up|Вверх
+moveDown|Move down|Вниз
+moveLeft|Move left|Влево
+moveRight|Move right|Вправо
+swap|Switch rows and columns|Поменять строки и столбцы местами
+invalid|Check the highlighted cells.|Проверьте выделенные ячейки.
+chartRows|Use the top row for series names and the first column for labels. Other cells must be numbers.|Верхняя строка задаёт названия рядов, первый столбец — подписи. В остальных ячейках нужны числа.
+tableRows|Paste a cell range directly from your spreadsheet.|Скопируйте диапазон из таблицы и вставьте в любую ячейку.
+chartLimit|Use 1–1,000 categories and up to 32 data series with 5,000 values in total.|От 1 до 1 000 категорий, не более 32 рядов и 5 000 значений в сумме.
+tableLimit|Use up to 256 rows, 32 columns and 1,500 cells per table.|До 256 строк, 32 столбцов и 1 500 ячеек в одной таблице.
+fieldLimit|A cell can contain up to 2,048 characters.|В ячейке может быть до 2 048 символов.
+format|Could not read the data. Use an unencrypted .xlsx, CSV or TSV under 16 MB.|Не удалось прочитать данные. Выберите незашифрованный файл XLSX, CSV или TSV до 16 МБ.
+radial|Pie and donut charts show the first series. Use non-negative values.|Круговая и кольцевая диаграммы показывают первый ряд. Используйте неотрицательные значения.
+savedValues|Excel formulas use the last values saved in the file.|Для формул Excel берутся последние значения, сохранённые в файле.
+unmerge|Unmerge cells|Разъединить ячейки
+merged|Unmerge cells before changing the grid.|Для изменения сетки разъедините ячейки.
+insert|Insert|Вставить
+convertChart|Convert to chart|Преобразовать в диаграмму
+convertTable|Convert to table|Преобразовать в таблицу
+metric|Quarter|Квартал
+first|Actual|Факт
+second|Plan|План
+undo|Undo changes|Отменить правки
+redo|Redo changes|Повторить правки
+applyText|Update data|Обновить данные
+seriesColor|Series color|Цвет ряда
+sheetError|Select a non-empty range inside the sheet, for example A1:C5.|Выберите непустой диапазон внутри листа, например A1:C5.
+select|Selected cell|Ячейка
+merge|Merge selection|Объединить ячейки
+copied|Copied as rows and columns|Данные скопированы по строкам и столбцам
+copy|Copy data|Скопировать данные
+newData|Replace all data|Заменить все данные
+discard|Discard unsaved data?|Отменить несохранённые изменения?
+discardYes|Discard changes|Отменить изменения

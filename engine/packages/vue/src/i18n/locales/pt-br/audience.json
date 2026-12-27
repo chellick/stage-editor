@@ -1,0 +1,20 @@
+{
+  "title": "Público ao vivo",
+  "hint": "Apresente e colete votos na mesma rede Wi-Fi.",
+  "network": "Rede local",
+  "privacy": "Link local sem criptografia. Use apenas em uma rede confiável. Qualquer pessoa com o link pode ver o slide atual e votar.",
+  "limits": "Notas privadas. Vídeo e áudio apenas neste dispositivo.",
+  "start": "Iniciar compartilhamento",
+  "stop": "Parar compartilhamento",
+  "join": "Leia o código para assistir e votar",
+  "pause": "Pausar",
+  "resume": "Retomar",
+  "viewers": "Espectadores",
+  "link": "Copiar link",
+  "copied": "Link copiado",
+  "offline": "Connect to a private Wi-Fi or Ethernet network, then try again.",
+  "failed": "Sharing stopped. Check local network access in System Settings and try again.",
+  "copyFailed": "Select the link and copy it manually.",
+  "refresh": "Atualizar",
+  "close": "Fechar"
+}

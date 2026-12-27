@@ -1,0 +1,34 @@
+room|Audience|Зрители|Publikum|Public|Público|Pubblico|Publiczność|Público|参加者|청중|观众|الجمهور
+guest|Guest|Зритель|Gast|Invité|Invitado|Ospite|Gość|Convidado|ゲスト|게스트|访客|ضيف
+block|Block this browser|Заблокировать браузер|Browser blockieren|Bloquer ce navigateur|Bloquear navegador|Blocca browser|Zablokuj przeglądarkę|Bloquear navegador|このブラウザをブロック|브라우저 차단|屏蔽此浏览器|حظر المتصفح
+unblock|Unblock|Разблокировать|Entsperren|Débloquer|Desbloquear|Sblocca|Odblokuj|Desbloquear|ブロック解除|차단 해제|取消屏蔽|إلغاء الحظر
+reactions|Live reactions|Реакции в эфире|Live-Reaktionen|Réactions en direct|Reacciones en vivo|Reazioni in diretta|Reakcje na żywo|Reações ao vivo|ライブリアクション|실시간 반응|实时反应|تفاعلات مباشرة
+questions|Q&A|Вопросы|Fragen|Questions|Preguntas|Domande|Pytania|Perguntas|質問|질문|问答|أسئلة
+enable|Accept questions|Принимать вопросы|Fragen zulassen|Recevoir les questions|Aceptar preguntas|Accetta domande|Przyjmuj pytania|Aceitar perguntas|質問を受け付ける|질문 받기|接受提问|قبول الأسئلة
+review|Questions stay private until you show them.|Вопросы видны только вам, пока вы их не покажете.|Fragen bleiben bis zur Freigabe privat.|Les questions restent privées avant publication.|Solo tú ves las preguntas antes de publicarlas.|Le domande restano private fino alla pubblicazione.|Pytania są prywatne do czasu publikacji.|As perguntas são privadas até serem exibidas.|質問は公開するまで非公開です。|질문은 공개 전까지 비공개입니다.|您展示问题前，只有您能看到。|الأسئلة خاصة إلى أن تعرضها.
+manage|Manage audience|Управлять аудиторией|Publikum verwalten|Gérer le public|Gestionar público|Gestisci pubblico|Zarządzaj publicznością|Gerenciar público|参加者を管理|청중 관리|管理观众|إدارة الجمهور
+show|Show to everyone|Показать всем|Allen zeigen|Montrer à tous|Mostrar a todos|Mostra a tutti|Pokaż wszystkim|Mostrar a todos|全員に表示|모두에게 표시|展示给所有人|العرض للجميع
+hide|Hide|Скрыть|Ausblenden|Masquer|Ocultar|Nascondi|Ukryj|Ocultar|隠す|숨기기|隐藏|إخفاء
+skip|Dismiss|Пропустить|Verwerfen|Ignorer|Descartar|Ignora|Odrzuć|Dispensar|却下|무시|忽略|تجاهل
+answered|Answered|Есть ответ|Beantwortet|Répondu|Respondida|Risposta data|Odpowiedziano|Respondida|回答済み|답변 완료|已回答|تم الرد
+restore|Restore|Вернуть|Wiederherstellen|Restaurer|Restaurar|Ripristina|Przywróć|Restaurar|復元|복원|恢复|استعادة
+empty|No questions yet|Вопросов пока нет|Noch keine Fragen|Pas encore de question|Sin preguntas|Nessuna domanda|Brak pytań|Nenhuma pergunta|質問はまだありません|아직 질문 없음|暂无问题|لا أسئلة بعد
+history|History|История|Verlauf|Historique|Historial|Cronologia|Historia|Histórico|履歴|기록|历史|السجل
+summary|Summary|Сводка|Übersicht|Bilan|Resumen|Riepilogo|Podsumowanie|Resumo|概要|요약|摘要|ملخص
+peak|Peak|Пик|Spitze|Pic|Máximo|Picco|Szczyt|Pico|最大|최대|峰值|الذروة
+visits|Views|Показы|Aufrufe|Vues|Vistas|Visite|Wyświetlenia|Exibições|表示|보기|浏览|المشاهدات
+duration|Time|Время|Zeit|Durée|Tiempo|Tempo|Czas|Tempo|時間|시간|时长|الوقت
+actions|Poll actions|Действия в опросах|Umfrageaktionen|Actions de vote|Acciones de voto|Azioni di voto|Akcje ankiet|Votações|投票操作|투표 활동|投票操作|أنشطة الاستطلاع
+export|Save summary as CSV|Сохранить сводку в CSV|Als CSV speichern|Enregistrer le bilan CSV|Guardar resumen CSV|Salva riepilogo CSV|Zapisz podsumowanie CSV|Salvar resumo CSV|概要をCSVで保存|요약을 CSV로 저장|保存 CSV 摘要|حفظ ملخص CSV
+privacy|Only counts and timings are saved.|В файле будут только числа и время.|Nur Zahlen und Zeiten werden gespeichert.|Seuls les nombres et les durées sont enregistrés.|Solo se guardan cifras y tiempos.|Si salvano solo numeri e tempi.|Tylko liczby i czasy.|Apenas números e tempos.|件数と時間のみ保存します。|수치와 시간만 저장합니다.|仅保存数量和时长。|يُحفظ العدد والوقت فقط.
+error|Could not save summary|Не удалось сохранить сводку|Speichern fehlgeschlagen|Échec de l’enregistrement|Error al guardar|Salvataggio non riuscito|Nie udało się zapisać|Falha ao salvar|保存できません|저장 실패|保存失败|تعذر الحفظ
+invite|Invite to present|Пригласить к показу|Zum Präsentieren einladen|Inviter à présenter|Invitar a presentar|Invita a presentare|Zaproś do prezentowania|Convidar para apresentar|発表に招待|발표자로 초대|邀请演示|دعوة للتقديم
+inviteHint|Check the guest number before inviting. One guest can advance slides and steps at a time.|Сверьте номер зрителя. Управлять слайдами и шагами может один приглашённый докладчик.|Prüfe zuerst die Gastnummer. Nur ein Gast kann Folien und Schritte steuern.|Vérifiez le numéro de l’invité. Un seul invité peut contrôler les diapositives et les étapes.|Confirma el número de invitado. Solo un invitado puede controlar las diapositivas y los pasos.|Verifica il numero dell’ospite. Un solo ospite può controllare diapositive e passaggi.|Sprawdź numer gościa. Tylko jeden gość może sterować slajdami i krokami.|Confira o número do convidado. Apenas um convidado pode controlar os slides e as etapas.|ゲスト番号を確認してから招待してください。スライドとステップを操作できるゲストは1人です。|초대 전에 참가자 번호를 확인하세요. 한 명만 슬라이드와 단계를 제어할 수 있습니다.|邀请前请核对访客编号。每次只能由一位访客控制幻灯片和步骤。|تحقق من رقم الضيف قبل دعوته. يمكن لضيف واحد فقط التحكم في الشرائح والخطوات.
+waiting|Awaiting reply|Ждём ответа|Antwort ausstehend|En attente de réponse|Esperando respuesta|In attesa di risposta|Oczekiwanie na odpowiedź|Aguardando resposta|応答待ち|응답 대기 중|等待回应|بانتظار الرد
+presenting|Presenting|Ведёт показ|Präsentiert|Présente|Presentando|Sta presentando|Prezentuje|Apresentando|発表中|발표 중|正在演示|يقدّم العرض
+revoke|Take back control|Вернуть управление|Steuerung zurückholen|Reprendre le contrôle|Recuperar control|Riprendi controllo|Odzyskaj kontrolę|Retomar controle|操作権を戻す|제어권 회수|收回控制权|استعادة التحكم
+cancelInvite|Cancel invite|Отменить приглашение|Einladung zurückziehen|Annuler l’invitation|Cancelar invitación|Annulla invito|Cofnij zaproszenie|Cancelar convite|招待を取り消す|초대 취소|取消邀请|إلغاء الدعوة
+declined|Invitation declined|Приглашение отклонено|Einladung abgelehnt|Invitation refusée|Invitación rechazada|Invito rifiutato|Zaproszenie odrzucone|Convite recusado|招待が辞退されました|초대 거절됨|邀请已拒绝|تم رفض الدعوة
+expired|Invitation expired|Время приглашения истекло|Einladung abgelaufen|Invitation expirée|Invitación caducada|Invito scaduto|Zaproszenie wygasło|Convite expirado|招待の期限が切れました|초대 만료됨|邀请已过期|انتهت صلاحية الدعوة
+released|Control returned|Управление возвращено|Steuerung zurückgegeben|Contrôle rendu|Control devuelto|Controllo restituito|Sterowanie zwrócone|Controle devolvido|操作権が戻りました|제어권 반환됨|控制权已交还|تمت إعادة التحكم
+ended|Presenter disconnected|Докладчик отключился|Verbindung getrennt|Présentateur déconnecté|Presentador desconectado|Presentatore disconnesso|Prezenter rozłączony|Apresentador desconectado|発表者が切断されました|발표자 연결 해제됨|演示者已断开连接|انقطع اتصال المقدّم

@@ -1,0 +1,30 @@
+heading|Replace fonts|Заменить шрифты
+find|Search in this document|Искать в документе
+every|All slides|Все слайды
+slide|Current slide|Этот слайд
+selection|Selection|Выделение
+replaceWith|Replace with|Заменить на
+typeface|Choose a family|Выберите семейство
+sample|Preview|Образец
+apply|Replace|Заменить
+all|All|Все
+problem|Unavailable|Недоступны
+noFonts|No matching text layers.|Подходящих текстовых слоёв нет.
+none|No unavailable fonts found.|Все используемые шрифты доступны.
+inaccessible|Protected or generated layers|Пропущено защищённых и автоматически созданных слоёв
+layers|Text layers|Текстовые слои
+slides|Slides|Слайды
+faces|Faces|Начертания
+newStyles|Closest matching faces|Ближайшие начертания
+help|New type keeps its size and color. The changed text is detached from font styles and font variables. Locked objects and chart data stay unchanged.|Размер и цвет останутся прежними. Изменённый текст отвяжется от стилей и переменных шрифта. Заблокированные объекты и данные графиков останутся без изменений.
+select|Find on slide|Найти на слайде
+skip|Leave unchanged|Оставить как есть
+missing|Not available|Нет шрифта
+issue|Missing glyphs in the new family|В новом шрифте нет символов
+loading|Loading faces…|Загружаю начертания…
+loadError|Some font files could not be loaded. Choose another family or install it in Stage.|Часть файлов не загрузилась. Выберите другое семейство или установите нужное в Stage.
+noChange|Choose a different family to replace the selected font.|Для замены выберите другое семейство.
+stale|The document has changed. Open the font list again.|Документ изменился. Откройте список шрифтов заново.
+install|Manage fonts|Управление шрифтами
+rich|Different fonts in one layer|Несколько шрифтов в слое
+slideCount|See affected slides|Номера слайдов

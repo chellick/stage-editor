@@ -1,0 +1,84 @@
+.stage-prototype {
+  pointer-events: auto;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  overscroll-behavior: contain;
+  isolation: isolate;
+  container-type: size;
+}
+.stage-prototype .proto-view {
+  position: absolute;
+  overflow: hidden;
+  transform-origin: 0 0;
+}
+.stage-prototype .proto-drawing,
+.stage-prototype .proto-zones {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  pointer-events: none;
+}
+.stage-prototype .proto-target {
+  position: absolute;
+  pointer-events: auto;
+  padding: 0;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  color: transparent;
+  outline: 0;
+  transition: background-color 200ms;
+}
+.stage-prototype .proto-target:focus-visible,
+.stage-prototype .proto-zones.is-hinted .proto-target {
+  background: rgb(68 134 255 / 28%);
+  box-shadow: inset 0 0 0 2px rgb(68 134 255 / 85%);
+}
+.stage-prototype .proto-tools {
+  display: flex;
+  position: absolute;
+  right: max(4px, 2cqmin);
+  top: max(4px, 2cqmin);
+  padding: 0.7cqmin;
+  gap: 0.4cqmin;
+  border-radius: 2.5cqmin;
+  background: rgb(23 23 23 / 84%);
+  opacity: 0;
+  transition: opacity 140ms;
+  pointer-events: none;
+}
+.stage-prototype[data-tools] .proto-tools,
+.stage-prototype .proto-tools:focus-within {
+  pointer-events: auto;
+  opacity: 1;
+}
+.stage-prototype .proto-tools button {
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  width: clamp(14px, 7.5cqmin, 50px);
+  height: clamp(14px, 7.5cqmin, 50px);
+  border: none;
+  border-radius: 2cqmin;
+  padding: 0;
+  background: transparent;
+  color: white;
+}
+.stage-prototype .proto-tools svg {
+  display: block;
+  width: 63%;
+  height: 63%;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+.stage-prototype .proto-tools button:hover {
+  background: rgb(255 255 255 / 18%);
+}
+.stage-prototype .proto-tools button:disabled {
+  display: none;
+}

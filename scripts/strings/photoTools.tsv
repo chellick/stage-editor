@@ -1,0 +1,36 @@
+cutout|Remove background|Убрать фон
+text|Extract text|Распознать текст
+shortCutout|Cut out|Убрать фон
+shortText|Get text|Распознать
+introCut|Stage finds the foreground on this Mac. Review the edges before you apply the mask.|Stage выделяет объекты на этом Mac. Перед применением проверьте границы.
+introText|Edit the detected lines, copy the text, or create a new slide with editable layers. The original image stays in place.|Проверьте строки, скопируйте текст или создайте слайд с редактируемыми слоями. Исходная картинка останется на месте.
+extracting|Recognizing text on this Mac…|Распознаём текст на этом Mac…
+isolating|Finding the subject on this Mac…|Выделяем объекты на этом Mac…
+firstRun|The first run can take a minute.|Первый запуск может занять минуту.
+original|Original|Оригинал
+result|Result|Результат
+transparent|Transparent background|Прозрачный фон
+light|White background|Белый фон
+dark|Dark background|Тёмный фон
+replace|Apply|Применить
+slide|New slide|Новый слайд
+insert|Insert as text|Вставить текст
+copy|Copy text|Скопировать текст
+copied|Copied|Скопировано
+lines|Text lines|Строки
+picked|Selected|Выбрано
+all|Select all|Выбрать всё
+none|Deselect all|Снять выделение
+emptyCut|No foreground detected. Try a photo with a clear subject.|Не удалось выделить объект. Попробуйте фото, где предмет отделён от фона.
+emptyText|No readable text detected.|Не удалось распознать текст на изображении.
+unavailable|Apple Vision couldn’t process this picture on this Mac.|Apple Vision не удалось обработать картинку на этом Mac.
+busy|Another image is being processed.|Другая картинка ещё обрабатывается.
+size|Choose a file up to 64 MB. Large images are processed at up to 6144 px on their longest edge.|Выберите файл до 64 МБ. У крупных картинок длинная сторона при обработке уменьшается до 6144 пикселей.
+timeout|Processing took too long. Retry with a smaller image.|Обработка заняла слишком много времени. Попробуйте уменьшить картинку.
+stale|The source changed. Reopen this tool.|Исходный слой изменился. Откройте инструмент ещё раз.
+retry|Try again|Повторить
+preserve|Keep lines in place|Сохранить расположение
+stack|Collect as a paragraph|Собрать в абзац
+paragraph|Recognized text|Распознанный текст
+check|Check spelling and numbers before inserting.|Проверьте орфографию и числа перед вставкой.
+photo|Image|Картинка

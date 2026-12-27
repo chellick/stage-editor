@@ -1,0 +1,12 @@
+{
+  "description": "Используется ваш вход в Codex CLI. Ключ API не нужен.",
+  "ready": "Вход в Codex выполнен",
+  "missing": "Установите Codex CLI и повторите проверку.",
+  "login": "Выполните codex login в Терминале и повторите проверку.",
+  "checking": "Проверяем Codex…",
+  "refresh": "Проверить снова",
+  "defaultModel": "По умолчанию в Codex",
+  "model": "Модель Codex",
+  "activate": "Выбрать Codex для дизайна",
+  "active": "Модель для дизайна"
+}

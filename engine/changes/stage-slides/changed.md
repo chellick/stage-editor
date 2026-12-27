@@ -1,0 +1,3 @@
+- Simplify the floating slides toolbar and use a chat icon for Codex in the slide sidebar.
+- Preview font styles on selected text while hovering over the style menu in Slides and Design.
+- Remove the live interaction picker from the slides toolbar and file menu. Search commands still insert individual interactions and existing slides retain their behavior.

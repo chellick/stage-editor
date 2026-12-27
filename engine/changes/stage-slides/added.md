@@ -1,0 +1,21 @@
+- Attach several triggers and ordered actions to a layer. Preview Smart Animate between matched layers in Stage and in offline HTML.
+- Type on slides without rebuilding a paragraph for the old styles or encoding a thumbnail between words.
+- Create local design files, arrange app and website screens, draw transitions between layers and preview or export a clickable offline prototype.
+- Use the Stage desktop build for Apple Silicon to open, save, recover and version local presentations. Browse recent files and thumbnails, keep favorites and export a copy.
+- Insert LaTeX equations as editable vector layers with a live preview, reopen their source with a double-click and save standalone SVG artwork.
+- Switch between slide view, grid view and detailed design tools. Apply editable layouts and saved templates, update linked palettes and typography, use icons offline and install custom fonts for this app.
+- Create editable charts and tables from pasted data or a local spreadsheet. Import an outline, Word document, presentation or PDF. The optional local assistant drafts and edits text and notes.
+- Review a deck for inaccessible colors, missing assets and broken links. Change media crops, blur and overlays independently of other layers, isolate a foreground and turn selected image text into editable text on a new slide.
+- Run a bundled script, develop a plugin in the local editor or open a plugin package with commands, parameter suggestions, HTML panels and media inputs.
+- Invite another local copy of Stage to edit a presentation. Each session has a temporary invitation, and guests can save a local copy.
+- Check spelling with macOS or installed text review plugins. Edit TypeScript directly with API completions and export a plugin with its original source.
+- Preview a slide range and choose the order for PDF, PowerPoint and PNG. Keep or omit speaker notes and skipped slides. PDF supports links between exported slides.
+- Split, offset or simplify editable contours with a live preview and a single undo step. Create QR codes, repeat patterns, mesh gradients and traced vector artwork.
+- Review GPT suggestions alongside slides in Stage for Mac. Choose the shared text, edit the draft and approve changes or insert new slides.
+- Choose White or Black in Assets and the template gallery, with 42 and 44 editable layouts respectively and a shared set of Inter styles.
+- Remove auto layout from the selected frames or a text layer’s direct parent using the visible slide inspector action, context menu or Option-Shift-A. Nested layouts stay intact.
+- Browse all slide fonts, try a sample, import fonts and filter by Cyrillic support. Set a Dock icon and edit the active presentation through a local MCP connection to Codex on Mac.
+- Use the signed-in Codex CLI on Mac for slide drafts and editor tools. Choose a model in the slide chat or Design settings without entering API credentials.
+- Choose six new ten-slide collections with editable type and offline photography, or use twelve additional layouts in both White and Black.
+- Insert ten editable slides apiece from Vision Lab, Luna, Ledger, Echo, Rush and Centre Court. White and Black each gain six chart layouts.
+- Switch chart palettes, category colors, number formats, grid lines, legends, marker dots and values while previewing the result. Gallery charts preview their own data.

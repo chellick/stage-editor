@@ -1,0 +1,58 @@
+import { allowAppBoot, APP_BOOT_TIMEOUT_MS, expect, test } from '#tests/e2e/fixtures'
+import { deckDriver } from '#tests/helpers/canvas/deck-driver'
+
+test.use({ locale: 'en-US' })
+
+test('parallel layer effects share a click and can pause, scrub and resume on the canvas', async ({
+  page
+}) => {
+  allowAppBoot()
+  await page.route('https://api.fontsource.org/**', (route) => route.fulfill({ json: [] }))
+  await page.goto('/?new=slides')
+  const animate = page.getByTestId('properties-tab-animate')
+  await expect(animate).toBeVisible({ timeout: APP_BOOT_TIMEOUT_MS })
+  const deck = deckDriver(() => page)
+  const [[first]] = await deck.order()
+  await deck.addAnimatedBox(first, 'First')
+  const second = await deck.addAnimatedBox(first, 'Second')
+  await deck.placeOnSlide(second, first, 560, 240)
+  await animate.click()
+  const rows = page.getByTestId('animate-step')
+  await expect(rows).toHaveCount(2)
+  const row = rows.last()
+  const settings = row.locator('[data-slot=animation-settings]')
+  if (!(await settings.isVisible()))
+    await row.locator('[data-property=animate-step-expand]').click()
+  await settings.locator('[data-property=animate-layer-style]').click()
+  await page.getByRole('option', { name: 'Spin' }).click()
+  await settings.locator('[data-property=animate-layer-trigger]').click()
+  await page.getByRole('option', { name: 'With previous' }).click()
+  await expect(row.getByRole('img', { name: 'With previous' })).toBeVisible()
+  expect((await deck.animations(first)).at(-1)).toMatchObject({
+    style: 'SPIN',
+    trigger: 'WITH_PREVIOUS'
+  })
+  await expect(rows.first()).toHaveAttribute('data-click', '1')
+  await expect(row).toHaveAttribute('data-click', '1')
+  const seek = page.getByTestId('animate-scrub')
+  await expect(seek).toHaveAttribute('max', '600')
+  const delay = settings.locator('[data-property=animate-layer-delay]')
+  await delay.dblclick()
+  await page.keyboard.press('ControlOrMeta+a')
+  await page.keyboard.type('250')
+  await page.keyboard.press('Enter')
+  await expect(seek).toHaveAttribute('max', '850')
+  await seek.fill('150')
+  await expect(rows.first()).toHaveAttribute('data-playing', 'true')
+  await expect(row).not.toHaveAttribute('data-playing', 'true')
+  await seek.fill('375')
+  await expect(row).toHaveAttribute('data-playing', 'true')
+  await expect(rows.first()).toHaveAttribute('data-playing', 'true')
+  await seek.fill('0')
+  await page.getByTestId('animate-play').click()
+  await page.getByTestId('animate-pause').click()
+  await expect(page.getByTestId('animate-stop')).toBeVisible()
+  await page.getByTestId('animate-play').click()
+  await expect(page.getByTestId('animate-stop')).toBeHidden()
+  expect(await deck.buildPreviewPlaying()).toBe(false)
+})

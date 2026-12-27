@@ -1,0 +1,13 @@
+- Add local video, audio and animated GIFs to slides. Preview clips on the canvas, trim them, choose playback settings and posters, and use videos or photos as slide backgrounds. A deck embeds each clip once.
+- Smart Animate matches named layers across slides. Preview a transition or scrub it frame by frame in the Animate panel.
+- Open PowerPoint files with editable slide content, speaker notes, charts and embedded media. Export native PowerPoint charts, transitions and playback controls.
+- Share the current slide and collect votes on a trusted local network from the desktop app. The presenter can pause or stop the session at any time.
+- Export one offline HTML file with interactive slides, videos, local voting, animations and hyperlinks. Speaker notes stay private unless included explicitly.
+- Draw on a slide, aim a laser pointer, pause movement, blank the screen and jump to a slide by number. Annotations stay with their slide for the current show. The private presenter window includes a stopwatch, countdown, next slide and notes.
+- Group object animations by dragging or using arrow keys and copy a transition to every slide. Rehearse a presentation and apply the recorded times to selected slides in one undoable edit.
+- Export a local H.264 MP4 with animation, video and an optional AAC soundtrack from unmuted clips and a narration file.
+- Copy and paste selected slides in deck order, preserving notes, motion, theme resources, video settings and links between the copied slides. The filmstrip context menu also offers Cut, Copy and Paste.
+- Format private speaker notes with bold, italics, highlights and lists. Keep them through .deck and PowerPoint edits, and include them in offline HTML only on request.
+- Moderate local audience questions, show live reactions, block a browser for the session and save a per-slide summary of counts and timings from the private presenter window.
+- Keep editable animated groups, click timing, Morph pairs, gradient shapes and text, mixed slide sizes and media crops when exchanging PowerPoint presentations. Clip and tint moving media in offline HTML.
+- Invite one audience device to navigate slides and builds over a trusted local connection. The guest accepts or declines. The host can take back control without sharing notes.

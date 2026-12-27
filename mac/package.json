@@ -1,0 +1,1 @@
+{"name":"stage-slides","description":"An independent, local presentation editor","version":"1.0.17","author":"Stage","main":"main.cjs","private":true,"devDependencies":{"@electron/packager":"20.3.1","electron":"45.8.2","playwright-core":"1.66.1"}}

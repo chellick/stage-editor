@@ -1,0 +1,13 @@
+choose|Prototype from .fig…|Прототип из .fig…|Prototyp aus .fig…|Prototype depuis .fig…|Prototipo desde .fig…|Prototipo da .fig…|Prototyp z .fig…|Protótipo de .fig…|.fig からプロトタイプ…|.fig에서 프로토타입…|从 .fig 导入原型…|نموذج من ‎.fig…
+heading|Embed a prototype|Встроить прототип|Prototyp einbetten|Intégrer un prototype|Insertar un prototipo|Incorpora un prototipo|Osadź prototyp|Incorporar protótipo|プロトタイプを埋め込む|프로토타입 삽입|嵌入原型|تضمين نموذج
+description|Choose a starting frame. Only linked screens are saved in the presentation. External links, variables and conditions are skipped.|Выберите первый экран. В презентацию попадут только связанные экраны. Внешние ссылки, переменные и условия будут пропущены.
+start|Starting frame|Первый экран|Startframe|Cadre de départ|Marco inicial|Frame iniziale|Ramka początkowa|Quadro inicial|開始フレーム|시작 프레임|起始画框|إطار البداية
+embed|Embed|Встроить|Einbetten|Intégrer|Insertar|Incorpora|Osadź|Incorporar|埋め込む|삽입|嵌入|تضمين
+replace|Replace from .fig…|Заменить из .fig…|Aus .fig ersetzen…|Remplacer depuis .fig…|Reemplazar desde .fig…|Sostituisci da .fig…|Zastąp z .fig…|Substituir de .fig…|.fig から置換…|.fig에서 교체…|从 .fig 替换…|استبدال من ‎.fig…
+frames|Screens|Экранов|Bildschirme|Écrans|Pantallas|Schermate|Ekrany|Telas|画面|화면|屏幕|الشاشات
+actions|Interactions|Действий|Interaktionen|Interactions|Interacciones|Interazioni|Interakcje|Interações|インタラクション|상호작용|交互|التفاعلات
+hints|Show hotspot hints|Подсказки при клике|Klickbereiche zeigen|Afficher les zones actives|Mostrar zonas activas|Mostra aree attive|Pokaż aktywne obszary|Mostrar áreas ativas|ホットスポットを表示|핫스팟 표시|显示热点|إظهار نقاط التفاعل
+error|Couldn’t open this prototype. Choose a local .fig file with visible frames.|Не удалось открыть прототип. Выберите локальный файл .fig с видимыми фреймами.
+limited|This flow is too large. Choose a smaller file or flow. Limits are 128 MiB source, 80 screens, 512 interactions and 64 MiB in images.|Слишком большой прототип. Выберите меньший файл или другой сценарий. Пределы — исходник 128 МиБ, 80 экранов, 512 действий и 64 МиБ изображений.
+loading|Preparing screens…|Подготовка экранов…|Bildschirme vorbereiten…|Préparation des écrans…|Preparando pantallas…|Preparazione schermate…|Przygotowywanie ekranów…|Preparando telas…|画面の準備中…|화면 준비 중…|正在准备屏幕…|جارٍ إعداد الشاشات…
+static|No supported interactions on this frame. You can embed it as a static preview.|На этом экране нет поддерживаемых действий. Его можно встроить как статичное изображение.

@@ -1,0 +1,35 @@
+{
+  "name": "Chapter map",
+  "api": "1.0.0",
+  "editorType": [
+    "slides"
+  ],
+  "main": "dist/code.js",
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  },
+  "menu": [
+    {
+      "name": "Insert or update",
+      "command": "build",
+      "parameters": [
+        {
+          "name": "Heading",
+          "key": "heading",
+          "allowFreeform": true
+        },
+        {
+          "name": "Palette",
+          "key": "palette"
+        }
+      ]
+    },
+    {
+      "name": "Remove navigation",
+      "command": "clean"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+heading|Check spelling|Проверить орфографию
+section|Spelling|Орфография
+language|Language|Язык
+auto|Russian and English|Русский и английский
+dictionary|Dictionary|Словарь
+reviewer|Review with|Способ проверки
+system|macOS dictionary|Словарь macOS
+plugin|Text review plugin|Плагин проверки текста
+working|Checking text…|Идёт проверка…
+again|Check again|Проверить снова
+correct|No spelling issues found|Замечаний нет
+nothing|There is no editable text here.|Здесь нет редактируемого текста.
+changes|Suggestions|Варианты
+replace|Replace|Заменить
+all|Replace all|Заменить все
+ignore|Ignore|Пропустить
+learn|Add to Stage dictionary|Добавить в словарь Stage
+include|Check this word again|Проверять это слово
+show|Locate on slide|Показать на слайде
+unavailable|The local spell checker is unavailable.|Системный словарь недоступен.
+missing|This dictionary is not installed on this Mac.|Этого словаря нет на Mac.
+stale|The source changed. Check again before replacing.|Текст изменился. Запустите проверку снова.
+partial|Some text could not be checked. Try a smaller selection.|Проверена часть текста. Попробуйте уменьшить выделение.
+badPlugin|This plugin could not review the selected text.|Плагину не удалось проверить выбранный текст.
+pluginHint|Only the text in the chosen scope is passed to the plugin.|Плагину передаётся только текст в выбранной области.
+words|Words|Слова
+skip|Locked layers, instances, tables and chart labels are skipped.|Пропускаем заблокированные слои, экземпляры, таблицы и подписи диаграмм.
+empty|No custom words yet.|Словарь пока пуст.
+manual|Type a correction|Введите исправление
+occurrences|Matches|Совпадения
+clear|Clear dictionary|Очистить словарь

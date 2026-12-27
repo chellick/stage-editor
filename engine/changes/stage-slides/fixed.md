@@ -1,0 +1,9 @@
+- Dark appearance extends across the slides canvas, including gaps in grid view, tabs, sidebars and the outline overlay. Changing the appearance leaves slides and exports unchanged.
+- Selecting layers, editing text and toggling the inspector preserve the current zoom and position in grid view. A double-click on content edits it in place.
+- Returning from a slide restores the last grid zoom and position, even after navigating to a different slide or resizing the window.
+- Keep the Stage slide chat, export sheet and model settings compact. Preview shared text with the eye button and reveal optional explanations on hover.
+- The home search field uses a compact placeholder and keeps its full accessible label for files and folders.
+- Videos in the editor and presentation view update the canvas as each frame arrives, even when Chromium batches its playback statistics.
+- Polls and other interactive cards keep their proportions on every screen and stay visible throughout slide transitions, with round markers and stable text.
+- Select and import WOFF2 fonts without runtime JavaScript compilation. A failed decode leaves the next font selection usable.
+- Keep category labels aligned with their bars and line endpoints. Place values clear of nearby series and axis ticks.

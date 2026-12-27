@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Stage Live</title>
+  <link rel="stylesheet" href="room.css">
+  <script defer src="spotlight.js"></script>
+  <script defer src="room.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#ff5c16"/><rect x="6" y="7" width="20" height="14" rx="2" fill="white"/><path d="M11 25h10M16 20v5" stroke="white" stroke-width="2.1" stroke-linecap="round"/></svg> Stage</div>
+    <span id="status" role="status"></span>
+  </header>
+  <main>
+    <div id="placeholder" role="status"></div>
+    <section id="screen" hidden>
+      <figure><img id="slide" alt=""></figure>
+      <div class="caption"><span id="counter"></span><span id="controller" hidden></span><span id="mode"></span></div>
+      <section id="spotlight" hidden aria-labelledby="turn">
+        <div class="handoff">
+          <div class="role">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 3h20M4 3v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V3M12 16v4m-4 2 4-2 4 2" />
+            </svg>
+            <strong id="turn" role="status"></strong>
+          </div>
+          <button type="button" id="release"></button>
+        </div>
+        <div id="invite" hidden>
+          <p id="permission"></p>
+          <div class="duo">
+            <button type="button" id="decline"></button>
+            <button type="button" id="accept" class="primary"></button>
+          </div>
+        </div>
+        <div id="remote" hidden>
+          <div class="duo">
+            <button type="button" id="previous">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+              <span></span>
+            </button>
+            <button type="button" id="next" class="primary">
+              <span></span>
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+            </button>
+          </div>
+          <div class="jump">
+            <label for="number" id="destination"></label>
+            <input id="number" type="text" inputmode="numeric" enterkeyhint="go" autocomplete="off" maxlength="6" pattern="[0-9]+">
+            <button type="button" id="go"></button>
+            <span id="step" role="status"></span>
+          </div>
+        </div>
+        <p id="remote-error" role="alert"></p>
+      </section>
+      <section id="feature" hidden aria-live="polite">
+        <h3></h3>
+        <p dir="auto"></p>
+      </section>
+      <div id="reactions" hidden></div>
+      <p id="reaction-status" role="status"></p>
+      <section id="ask" hidden>
+        <label for="draft"></label>
+        <textarea id="draft" rows="2" dir="auto" maxlength="240" autocomplete="off"></textarea>
+        <div>
+          <span id="feedback" role="status"></span>
+          <button type="button" id="send"></button>
+        </div>
+      </section>
+    </section>
+    <section id="polls"></section>
+  </main>
+  <footer id="notice"></footer>
+</body>
+</html>

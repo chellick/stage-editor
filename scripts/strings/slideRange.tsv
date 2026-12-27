@@ -1,0 +1,29 @@
+heading|Export selected slides|Экспорт выбранных слайдов
+hint|Choose slides, order and format|Выберите слайды, их порядок и формат
+select|Choose slides…|Выбрать слайды…
+intro|Numbers follow the original order, including skipped slides.|Нумерация идёт по порядку, включая пропущенные слайды.
+back|Back|Назад
+exportFile|Export|Экспортировать
+all|All|Все
+current|Current|Текущий
+selected|Selection|Выделенные
+custom|Range|Диапазон
+numbers|Slide numbers|Номера слайдов
+example|For example, 5, 1–3, 8|Например, 5, 1–3, 8
+order|Export order|Порядок экспорта
+clear|Clear|Очистить
+invalid|Check the slide numbers and ranges.|Проверьте номера слайдов и границы диапазонов.
+none|No slides to export|Нет слайдов для экспорта
+skipped|Include skipped slides|Включить пропущенные слайды
+hidden|Skipped slide|Пропущенный слайд
+notes|Include speaker notes|Добавить заметки докладчика
+zip|Images will be numbered in a ZIP file.|Картинки сохранятся в ZIP с порядковыми номерами.
+page|Page|Страница
+next|Next page|Следующая страница
+previous|Previous page|Предыдущая страница
+format|File format|Формат файла
+scale|Image scale|Масштаб картинок
+slides|Slides|Слайды
+updated|The slide order changed. Review your selection.|Порядок слайдов изменился. Проверьте выбор.
+retry|Review|Проверить
+tooBig|Reduce the image scale for this slide size.|Для такого размера слайдов уменьшите масштаб.

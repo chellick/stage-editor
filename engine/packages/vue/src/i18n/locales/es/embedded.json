@@ -1,0 +1,15 @@
+{
+  "choose": "Prototipo desde .fig…",
+  "heading": "Insertar un prototipo",
+  "description": "Choose a starting frame. Only linked screens are saved in the presentation. External links, variables and conditions are skipped.",
+  "start": "Marco inicial",
+  "embed": "Insertar",
+  "replace": "Reemplazar desde .fig…",
+  "frames": "Pantallas",
+  "actions": "Interacciones",
+  "hints": "Mostrar zonas activas",
+  "error": "Couldn’t open this prototype. Choose a local .fig file with visible frames.",
+  "limited": "This flow is too large. Choose a smaller file or flow. Limits are 128 MiB source, 80 screens, 512 interactions and 64 MiB in images.",
+  "loading": "Preparando pantallas…",
+  "static": "No supported interactions on this frame. You can embed it as a static preview."
+}

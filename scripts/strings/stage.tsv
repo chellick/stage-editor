@@ -1,0 +1,62 @@
+share|Share|Поделиться|Teilen|Partager|Compartir|Condividi|Udostępnij|Compartilhar|共有|공유|分享|مشاركة
+files|Files|Файлы|Dateien|Fichiers|Archivos|File|Pliki|Arquivos|ファイル|파일|文件|الملفات
+local|Local|Локально|Lokal|Local|Local|Locale|Lokalne|Local|ローカル|로컬|本地|محلي
+drafts|Drafts|Черновики|Entwürfe|Brouillons|Borradores|Bozze|Wersje robocze|Rascunhos|下書き|초안|草稿|المسودات
+recents|Recents|Недавние|Zuletzt|Récents|Recientes|Recenti|Ostatnie|Recentes|最近|최근|最近|الأخيرة
+onMac|On this Mac|На этом Mac|Auf diesem Mac|Sur ce Mac|En este Mac|Su questo Mac|Na tym Macu|Neste Mac|このMac内|이 Mac에서|在此 Mac 上|على هذا الـ Mac
+fonts|Fonts|Шрифты|Schriften|Polices|Fuentes|Font|Czcionki|Fontes|フォント|글꼴|字体|الخطوط
+openExample|Open example deck|Открыть пример|Beispiel öffnen|Ouvrir l’exemple|Abrir ejemplo|Apri esempio|Otwórz przykład|Abrir exemplo|サンプルを開く|예시 열기|打开示例|فتح المثال
+searchFiles|Search files|Найти файл|Dateien suchen|Rechercher des fichiers|Buscar archivos|Cerca file|Szukaj plików|Buscar arquivos|ファイルを検索|파일 검색|搜索文件|البحث في الملفات
+editFile|Edit file menu|Меню файла|Dateimenü|Menu du fichier|Menú de archivo|Menu file|Menu pliku|Menu do arquivo|ファイルメニュー|파일 메뉴|文件菜单|قائمة الملف
+addBlank|Add blank slide|Добавить пустой слайд|Leere Folie hinzufügen|Ajouter une diapositive vide|Añadir diapositiva en blanco|Aggiungi diapositiva vuota|Dodaj pusty slajd|Adicionar slide em branco|空白のスライドを追加|빈 슬라이드 추가|添加空白幻灯片|إضافة شريحة فارغة
+presenterNotes|Show presenter notes|Показать заметки докладчика|Notizen anzeigen|Afficher les notes|Mostrar notas|Mostra note|Pokaż notatki|Mostrar notas|発表者ノートを表示|발표자 노트 표시|显示演讲者备注|إظهار ملاحظات المقدم
+hideNotes|Hide presenter notes|Скрыть заметки докладчика|Notizen ausblenden|Masquer les notes|Ocultar notas|Nascondi note|Ukryj notatki|Ocultar notas|発表者ノートを隠す|발표자 노트 숨기기|隐藏演讲者备注|إخفاء ملاحظات المقدم
+notesHint|Add presenter notes…|Заметки для выступления…|Notizen hinzufügen…|Ajouter des notes…|Añadir notas…|Aggiungi note…|Dodaj notatki…|Adicionar notas…|発表者ノートを追加…|발표자 노트 추가…|添加演讲者备注…|إضافة ملاحظات المقدم…
+slidesMode|Slides mode|Режим слайдов|Folienmodus|Mode diapositives|Modo diapositivas|Modalità diapositive|Tryb slajdów|Modo de slides|スライドモード|슬라이드 모드|幻灯片模式|وضع الشرائح
+actions|Actions|Действия|Aktionen|Actions|Acciones|Azioni|Czynności|Ações|アクション|동작|操作|الإجراءات
+plugins|Plugins|Плагины|Plugins|Plugins|Plugins|Plugin|Wtyczki|Plugins|プラグイン|플러그인|插件|الإضافات
+all|All|Все|Alle|Tout|Todo|Tutto|Wszystko|Todos|すべて|전체|全部|الكل
+shapes|Shapes|Фигуры|Formen|Formes|Formas|Forme|Kształty|Formas|図形|도형|形状|الأشكال
+live|Live interaction|Интерактивы|Live-Interaktion|Interaction en direct|Interacción en vivo|Interazione dal vivo|Interakcje na żywo|Interação ao vivo|ライブ操作|실시간 상호작용|实时互动|التفاعل المباشر
+picture|Image/video…|Изображение или видео…|Bild/Video…|Image ou vidéo…|Imagen o vídeo…|Immagine o video…|Obraz lub film…|Imagem/vídeo…|画像・動画…|이미지/동영상…|图片/视频…|صورة أو فيديو…
+exportCopy|Export a copy|Экспорт копии|Kopie exportieren|Exporter une copie|Exportar copia|Esporta una copia|Eksportuj kopię|Exportar cópia|コピーを書き出す|사본 내보내기|导出副本|تصدير نسخة
+localCopy|Save a local copy|Сохранить локальную копию|Kopie lokal speichern|Enregistrer une copie locale|Guardar una copia local|Salva una copia locale|Zapisz kopię lokalną|Salvar uma cópia local|ローカルコピーを保存|로컬 사본 저장|保存本地副本|حفظ نسخة محلية
+copyHint|Only you can access this file. Export a copy to share it.|Файл хранится у вас. Чтобы поделиться, экспортируйте копию.
+editableDeck|Editable slides, notes and embedded media|Слои, заметки и встроенные медиа
+editablePptx|PowerPoint with editable text and shapes|PowerPoint с редактируемым текстом и фигурами
+imageSequence|One image per slide|Отдельная картинка для каждого слайда
+staticPdf|One page per slide|По странице на слайд
+mediaHint|Keep a .deck for interactions and transitions. PowerPoint embeds clips. Playback depends on codec support. PNG and PDF use still images.|Сохраните .deck для переходов и интерактивов. PowerPoint включает клипы, воспроизведение зависит от кодека. В PDF и PNG останутся кадры.
+profile|Profile and settings|Профиль и настройки
+help|Help|Помощь|Hilfe|Aide|Ayuda|Aiuto|Pomoc|Ajuda|ヘルプ|도움말|帮助|المساعدة
+moveTools|Move tools|Перемещение и масштаб
+typeTools|Type tools|Инструменты текста
+shapeTools|Shape tools|Инструменты фигур
+creationTools|Creation tools|Инструменты рисования
+showLayers|Show layers|Показать слои
+rename|Rename|Переименовать|Umbenennen|Renommer|Cambiar nombre|Rinomina|Zmień nazwę|Renomear|名前を変更|이름 바꾸기|重命名|إعادة تسمية
+current|Scroll to current slide|Перейти к текущему слайду
+more|More options|Другие действия
+copySlide|Copy slide as PNG|Скопировать слайд как PNG
+interactiveHtml|Interactive HTML|Интерактивный HTML
+offlineHtml|One offline file with embedded media and playback controls|Один файл с медиа и управлением показом без интернета
+includePrivate|Include speaker notes in HTML|Включить заметки докладчика в HTML
+dockTitle|Dock icon|Иконка в Dock
+dockHint|Choose a color or use a square PNG or JPG. Applies while Stage is running.|Выберите цвет или квадратную картинку PNG или JPG. Иконка видна, пока Stage открыт.
+dockCustom|Choose image…|Своя картинка…
+dockReset|Restore original|Вернуть исходную
+dockOrange|Orange|Оранжевый
+dockBlue|Blue|Синий
+dockViolet|Violet|Фиолетовый
+dockGreen|Green|Зелёный
+dockPink|Pink|Розовый
+dockGraphite|Graphite|Графитовый
+dockError|Could not apply icon. Choose a PNG or JPG up to 8 MB.|Не удалось сменить иконку. Выберите PNG или JPG до 8 МБ.
+stageBridge|Codex and MCP|Codex и MCP
+stageAccess|Access to the active presentation|Доступ к открытой презентации
+stageAccessHint|Local clients running under your Mac account can read slides, preview them and edit the active deck. Turn this off to disconnect them.|Локальные приложения под вашей учётной записью macOS могут просматривать и менять слайды в активной вкладке. Выключите доступ, чтобы отключить их.
+stageBridgeInfo|Open a deck, then ask Codex in chat. Your changes appear here and can be undone with ⌘Z.|Откройте презентацию и дайте задание в чате Codex. Изменения появятся здесь. Отменить их можно через ⌘Z.
+stageBridgeExample|In Stage, shorten the title on the current slide and add speaker notes.|В Stage сократи заголовок текущего слайда и добавь заметки докладчика.
+stageConnectionError|Connection unavailable. Restart Stage and try again.|Подключение недоступно. Перезапустите Stage и попробуйте ещё раз.
+stageConnected|Enabled on this Mac|Включено на этом Mac
+stageDisabled|Access off|Доступ выключен

@@ -1,0 +1,17 @@
+{
+  "name": "stage-workspace",
+  "description": "Desktop build tools and local extensions for Stage",
+  "private": true,
+  "scripts": {
+    "build": "zsh scripts/build.sh",
+    "test:app": "node mac/tests/smoke.cjs --release",
+    "test:files": "node mac/tests/files.cjs --release"
+  },
+  "dependencies": {
+    "@jitl/quickjs-wasmfile-release-sync": "0.32.0",
+    "@visioncortex/vtracer": "1.1.0",
+    "mathjax-full": "3.2.2",
+    "pdfjs-dist": "6.5.438",
+    "quickjs-emscripten-core": "0.32.0"
+  }
+}

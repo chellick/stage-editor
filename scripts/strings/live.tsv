@@ -1,0 +1,28 @@
+poll|Poll|Опрос|Umfrage|Sondage|Encuesta|Sondaggio|Ankieta|Enquete|アンケート|설문|投票|استطلاع
+stamps|Stamps|Штампы|Stempel|Tampons|Sellos|Timbri|Stemple|Carimbos|スタンプ|스탬프|图章|أختام
+alignment|Alignment|Шкала согласия|Zustimmung|Accord|Consenso|Consenso|Poziom zgody|Concordância|同意度|동의 정도|意见一致度|درجة الموافقة
+prototype|Prototype|Прототип|Prototyp|Prototype|Prototipo|Prototipo|Prototyp|Protótipo|プロトタイプ|프로토타입|原型|نموذج أولي
+hint|Ask a question, collect reactions or let people explore a prototype during the presentation.|Добавьте вопрос, соберите реакции или предложите зрителям попробовать прототип во время показа.
+question|Question|Вопрос|Frage|Question|Pregunta|Domanda|Pytanie|Pergunta|質問|질문|问题|السؤال
+answers|Options|Ответы|Optionen|Options|Opciones|Opzioni|Opcje|Opções|選択肢|선택지|选项|الخيارات
+addChoice|Add option|Добавить ответ
+showResults|Show results|Показать результаты
+hideResults|Hide results|Скрыть результаты
+reset|Reset results|Сбросить результаты
+edit|Edit interaction|Редактировать интерактив
+play|Try it|Попробовать
+defaultQuestion|Which direction should we explore?|Какую идею стоит развить?
+option|Option|Вариант|Option|Option|Opción|Opzione|Opcja|Opção|選択肢|선택지|选项|خيار
+agreeQuestion|How much do you agree?|Насколько вы согласны?
+agree|Agree|Согласен
+disagree|Disagree|Не согласен
+react|How do you feel about this?|Что вы об этом думаете?
+vote|Vote|Голосовать
+votes|Votes|Голоса
+choose|Choose slides to explore|Выберите слайды для прототипа
+step|Use arrows to browse|Листайте стрелками
+addSlides|Add another slide to link to it.|Создайте ещё один слайд для ссылки.
+apply|Apply|Применить
+open|Open slide|Перейти к слайду
+results|Responses|Ответы
+remove|Remove option|Удалить вариант

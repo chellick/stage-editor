@@ -1,0 +1,36 @@
+fill|Fill|Заливка
+text|Text|Текст
+square|Rectangle|Прямоугольник
+frame|Frame|Фрейм
+ellipse|Ellipse|Эллипс
+star|Star|Звезда
+polygon|Polygon|Многоугольник
+line|Line|Линия
+vector|Vector|Вектор
+shape|Shape|Фигура
+corners|Corners|Скругление
+link|Link|Ссылка
+linkTo|Add URL or slide number|Адрес или номер слайда
+addLink|Create link|Добавить ссылку
+badLink|Use a valid URL or a slide number in this deck.|Введите адрес или номер слайда этой презентации.
+border|Border|Обводка
+width|Border width|Толщина
+dashed|Large dash|Крупный пунктир
+dotted|Small dash|Мелкий пунктир
+solid|Solid|Сплошная
+shadow|Shadow|Тень
+low|Low|Лёгкая
+medium|Medium|Средняя
+high|High|Глубокая
+none|None|Нет
+templateColors|Template colors|Цвета шаблона
+other|Others in this deck|Другие в презентации
+custom|Custom color|Свой цвет
+picker|Color picker|Выбор цвета
+current|Current slide|Текущий слайд
+more|More properties|Все свойства
+removeLayout|Remove auto layout|Убрать автолейаут
+local|Local slide colors|Локальные цвета
+reset|Clear styling|Сбросить форматирование
+styleLabel|Text style|Стиль текста
+removeParentLayout|Remove parent auto layout|Убрать автолейаут рамки

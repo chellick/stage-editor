@@ -1,0 +1,233 @@
+import type { FigPageManifestEntry } from '@open-pencil/kiwi/fig'
+import { loadFigDataDecompressor } from '@open-pencil/kiwi/fig/container'
+import type { SceneGraph } from '@open-pencil/scene-graph'
+import { toError } from '@open-pencil/std/errors'
+
+import { IS_BROWSER } from '#core/constants'
+import { receiveDeckLayers } from '#core/kiwi/fig/parse/compact'
+import { deserializeSceneGraph } from '#core/kiwi/fig/parse/transfer'
+import {
+  registerFigPopulationWorker,
+  registerOriginalArchiveRequest
+} from '#core/kiwi/fig/population/client'
+import {
+  localFigArchive,
+  registerFigArchive,
+  workerFigArchive
+} from '#core/kiwi/fig/session/archive/access'
+import { createFigSessionWorker } from '#core/kiwi/fig/session/client'
+import {
+  registerReaderRecovery,
+  registerReaderSession
+} from '#core/kiwi/fig/session/document-state'
+import type { FigSessionOpenRequest, FigSessionResponse } from '#core/kiwi/fig/session/protocol'
+import { openReaderSession } from '#core/kiwi/fig/session/reader'
+
+import { makeDuplicateResourcesLocal } from './duplicate-resources'
+
+export interface ParseFigFileOptions {
+  populate?: 'all' | 'first-page' | 'none'
+  onPages?: (pages: readonly FigPageManifestEntry[]) => void
+  signal?: AbortSignal
+}
+
+class ReaderSemanticError extends Error {
+  override name = 'ReaderSemanticError'
+}
+
+/** Takes `bytes`: the document keeps them as its archive, and its images are views of them. */
+function parseFigFileSync(bytes: ArrayBuffer, options: ParseFigFileOptions = {}): SceneGraph {
+  options.signal?.throwIfAborted()
+  const reader = openReaderSession(bytes, options.populate)
+  options.onPages?.(reader.pages)
+  options.signal?.throwIfAborted()
+  registerReaderSession(bytes, reader.session, reader.diagnostics)
+  // Taken now, while the records are decoded: the archive outlives the reader's session.
+  const archiveInfo = reader.session.archiveRecordInfo()
+  const archive = localFigArchive(bytes, () => archiveInfo)
+  registerFigArchive(reader.graph, archive)
+  registerOriginalArchiveRequest(reader.graph, async () => new Uint8Array(bytes))
+  makeDuplicateResourcesLocal(reader.graph, archiveInfo.duplicateResources)
+  return reader.graph
+}
+
+/** Takes `buffer`: it moves to the worker, which reads it and keeps it as the original archive. */
+export async function parseFigFileViaWorker(
+  buffer: ArrayBuffer,
+  options: ParseFigFileOptions,
+  createWorker: () => Worker = createFigSessionWorker
+): Promise<SceneGraph> {
+  options.signal?.throwIfAborted()
+  // The worker loads its own; this thread patches the archive on save, which reads it again.
+  await loadFigDataDecompressor()
+  return new Promise((resolve, reject) => {
+    options.signal?.throwIfAborted()
+    const worker = createWorker()
+    const channel = new MessageChannel()
+    const abort = () => {
+      channel.port1.postMessage({ type: 'dispose' })
+      channel.port1.close()
+      worker.terminate()
+      reject(new DOMException('Aborted', 'AbortError'))
+    }
+    options.signal?.addEventListener('abort', abort, { once: true })
+    const cleanupAbort = () => options.signal?.removeEventListener('abort', abort)
+
+    const received = receiveDeckLayers()
+    channel.port1.onmessage = (e: MessageEvent<FigSessionResponse>) => {
+      if (e.data.type === 'page-manifest') {
+        options.onPages?.(e.data.pages)
+        return
+      }
+      if (e.data.type === 'deck-layers') {
+        try {
+          received.add(e.data.layers)
+        } catch (error) {
+          cleanupAbort()
+          channel.port1.close()
+          worker.terminate()
+          reject(toError(error))
+        }
+        return
+      }
+      if (e.data.type !== 'graph') return
+      if (e.data.error || !e.data.graph) {
+        cleanupAbort()
+        channel.port1.close()
+        worker.terminate()
+        reject(new ReaderSemanticError(e.data.error ?? 'Worker failed to parse .fig file'))
+        return
+      }
+      try {
+        const graph = deserializeSceneGraph(e.data.graph, received.complete(e.data.sentLayers))
+        if (options.populate === 'first-page' || options.populate === 'none') {
+          cleanupAbort()
+          const { checkpoint, archiveInfo, archive: bytes } = e.data
+          if (!checkpoint || !archiveInfo || !bytes) {
+            throw new Error('Missing reader checkpoint')
+          }
+          registerReaderRecovery(graph, bytes, checkpoint)
+          const localArchive = () => localFigArchive(bytes, () => archiveInfo)
+          if (e.data.handedOff) {
+            // Recover pending pages from the checkpoint as needed. Stored video,
+            // original saves and patches can all stream views of this one buffer.
+            channel.port1.close()
+            worker.terminate()
+            registerFigArchive(graph, localArchive())
+            registerOriginalArchiveRequest(graph, async () => new Uint8Array(bytes))
+          } else {
+            const archive = workerFigArchive(channel.port1, worker, localArchive)
+            registerFigPopulationWorker(graph, worker, channel.port1, () => archive.dropWorker())
+            registerFigArchive(graph, archive)
+            registerOriginalArchiveRequest(graph, () => archive.original())
+          }
+          makeDuplicateResourcesLocal(graph, archiveInfo.duplicateResources)
+        } else {
+          cleanupAbort()
+          channel.port1.close()
+          worker.terminate()
+          makeDuplicateResourcesLocal(graph, e.data.archiveInfo?.duplicateResources ?? [])
+        }
+        resolve(graph)
+      } catch (error) {
+        cleanupAbort()
+        channel.port1.close()
+        worker.terminate()
+        reject(toError(error))
+      }
+    }
+    channel.port1.start()
+    worker.onerror = (err) => {
+      cleanupAbort()
+      channel.port1.close()
+      worker.terminate()
+      reject(new Error(err.message || 'Worker failed to parse .fig file'))
+    }
+    const request: FigSessionOpenRequest = {
+      type: 'open',
+      chunkDeck: true,
+      buffer,
+      options: { populate: options.populate },
+      port: channel.port2
+    }
+    worker.postMessage(request, [buffer, channel.port2])
+  })
+}
+
+/**
+ * Opens the file in a worker, which takes `buffer`. If the worker fails after taking it, the
+ * main thread reads the archive again with `readAgain`.
+ */
+export async function parseFigFileInWorker(
+  buffer: ArrayBuffer,
+  options: ParseFigFileOptions,
+  readAgain: () => Promise<ArrayBuffer>,
+  createWorker: () => Worker = createFigSessionWorker
+): Promise<SceneGraph> {
+  try {
+    return await parseFigFileViaWorker(buffer, options, createWorker)
+  } catch (error) {
+    if (options.signal?.aborted || error instanceof ReaderSemanticError) {
+      throw error
+    }
+    console.warn('Worker parsing failed, falling back to main thread:', error)
+    const archive = buffer.byteLength > 0 ? buffer : await readArchiveAgain(readAgain)
+    options.signal?.throwIfAborted()
+    return parseFigFileSync(archive, options)
+  }
+}
+
+async function readArchiveAgain(readAgain: () => Promise<ArrayBuffer>): Promise<ArrayBuffer> {
+  try {
+    return await readAgain()
+  } catch (cause) {
+    throw new Error('The file changed while it was opening. Open it again.', { cause })
+  }
+}
+
+/** Where a file's bytes come from; each call hands over bytes nothing else writes to. */
+interface FigFileSource {
+  forReader(): ArrayBuffer
+  forWorker(): ArrayBuffer
+  readAgain(): Promise<ArrayBuffer>
+}
+
+async function parseFigSource(
+  source: FigFileSource,
+  options: ParseFigFileOptions
+): Promise<SceneGraph> {
+  options.signal?.throwIfAborted()
+  // Loaded here even when a worker opens the file: recovering its pages later reads the archive
+  // again on this thread.
+  await loadFigDataDecompressor()
+  options.signal?.throwIfAborted()
+  if (typeof Worker !== 'undefined' && IS_BROWSER) {
+    return parseFigFileInWorker(source.forWorker(), options, () => source.readAgain())
+  }
+  return parseFigFileSync(source.forReader(), options)
+}
+
+/** Leaves `data` whole: the document reads and keeps one copy of it. */
+export async function parseFigFile(
+  data: ArrayBuffer | Uint8Array,
+  options: ParseFigFileOptions = {}
+): Promise<SceneGraph> {
+  const view = data instanceof Uint8Array ? data : new Uint8Array(data)
+  const copy = () => new Uint8Array(view).buffer
+  return parseFigSource(
+    { forReader: copy, forWorker: copy, readAgain: async () => copy() },
+    options
+  )
+}
+
+export async function readFigFile(
+  file: File,
+  options: ParseFigFileOptions = {}
+): Promise<SceneGraph> {
+  options.signal?.throwIfAborted()
+  const buffer = await file.arrayBuffer()
+  return parseFigSource(
+    { forReader: () => buffer, forWorker: () => buffer, readAgain: () => file.arrayBuffer() },
+    options
+  )
+}

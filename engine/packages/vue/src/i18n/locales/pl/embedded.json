@@ -1,0 +1,15 @@
+{
+  "choose": "Prototyp z .fig…",
+  "heading": "Osadź prototyp",
+  "description": "Choose a starting frame. Only linked screens are saved in the presentation. External links, variables and conditions are skipped.",
+  "start": "Ramka początkowa",
+  "embed": "Osadź",
+  "replace": "Zastąp z .fig…",
+  "frames": "Ekrany",
+  "actions": "Interakcje",
+  "hints": "Pokaż aktywne obszary",
+  "error": "Couldn’t open this prototype. Choose a local .fig file with visible frames.",
+  "limited": "This flow is too large. Choose a smaller file or flow. Limits are 128 MiB source, 80 screens, 512 interactions and 64 MiB in images.",
+  "loading": "Przygotowywanie ekranów…",
+  "static": "No supported interactions on this frame. You can embed it as a static preview."
+}

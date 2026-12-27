@@ -1,0 +1,77 @@
+single|Presentation|Презентация|Präsentation|Présentation|Presentación|Presentazione|Prezentacja|Apresentação|プレゼンテーション|프레젠테이션|演示|عرض تقديمي
+notes|Presentation with notes|С заметками|Mit Notizen|Avec des notes|Con notas|Con note|Z notatkami|Com notas|ノート付き|발표자 노트 포함|带备注演示|مع ملاحظات
+oneView|Show the slides in one window.|Одно окно для показа слайдов.
+twoViews|Show slides and keep notes in a separate window.|Слайды и отдельное окно с заметками.
+preview|Presentation options|Варианты показа
+show|Present this slide|Показать этот слайд
+addTheme|Add theme color|Добавить цвет шаблона
+editTheme|Edit template color|Цвет шаблона
+custom|Custom|Свой цвет
+libraries|Libraries|Библиотеки
+addColor|Add color|Добавить цвет
+format|Color format|Формат цвета
+picker|Sample color|Пипетка
+select|Pick a color|Выбрать цвет
+more|Show more colors|Показать ещё цвета
+less|Show fewer colors|Свернуть палитру
+name|Name|Имя
+placeholder|Add a name…|Введите название…
+fallbackName|Color|Цвет
+applied|Linked to template style|Связан со стилем шаблона
+all|Across linked slides|На связанных слайдах
+libraryColor|Use a library color|Цвет из библиотеки
+deleteColor|Delete color|Удалить цвет
+noColor|No colors available in this library.|В этой библиотеке нет цветов.
+hue|Hue|Цветовой тон
+sv|Saturation and brightness|Насыщенность и яркость
+alpha|Opacity|Непрозрачность
+brightness|Brightness|Яркость
+saturation|Saturation|Насыщенность
+lightness|Lightness|Светлота
+red|Red|Красный
+green|Green|Зелёный
+blue|Blue|Синий
+copy|Copy color|Скопировать цвет
+paste|Paste color|Вставить цвет
+invalid|Enter a color like #FF5C16 or rgba(40, 90, 50, 0.8).|Введите цвет в формате #FF5C16 или rgba(40, 90, 50, 0.8).
+choose|Choose media…|Выбрать файл…
+mediaScale|Media scale|Масштаб медиа
+rotate|Rotate 90° right|Повернуть на 90° вправо
+overlay|Overlay|Наложение
+blur|Blur|Размытие
+blurTitle|Layer blur|Размытие слоя
+opacity|Overlay opacity|Непрозрачность наложения
+strength|Blur strength|Сила размытия
+crop|Crop|Обрезка
+tile|Tile|Плитка
+tileScale|Tile scale|Масштаб плитки
+reset|Reset|Сбросить
+adjust|Adjust image|Коррекция
+exposure|Exposure|Экспозиция
+contrast|Contrast|Контраст
+temperature|Temperature|Температура
+tint|Tint|Оттенок
+highlights|Highlights|Светлые области
+shadows|Shadows|Тени
+normal|Original|Оригинал
+warm|Warm|Теплее
+cool|Cool|Холоднее
+mono|Mono|Моно
+vivid|Vivid|Яркий
+faded|Fade|Мягкий
+zoom|Zoom|Увеличение
+panX|Horizontal position|Положение по горизонтали
+panY|Vertical position|Положение по вертикали
+before|Hold to show the original|Удерживайте, чтобы увидеть оригинал
+commit|Apply|Применить
+themeHint|Updates all slides that use this template color.|Изменит все слайды с этим цветом шаблона.
+newThemeHint|Add this color to the template style for reuse.|Цвет сохранится в палитре шаблона.
+inUse|In use|Используется
+bounds|Handles|Точки
+start|From start|С начала
+effect|Media appearance|Оформление медиа
+newFill|Insert an image or a video as the background|Фон из фото или видео
+paint|Gradient stop|Точка градиента
+role|Current color|Текущий цвет
+allColors|All colors|Все цвета
+noChanges|No changes|Без изменений

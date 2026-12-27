@@ -1,0 +1,23 @@
+export const deskMessageDefaults = {
+  "starred": "Starred",
+  "star": "Add to starred",
+  "unstar": "Remove from starred",
+  "reveal": "Show in Finder",
+  "forget": "Remove from Recents",
+  "recentEmpty": "Presentations you open or save will appear here.",
+  "starEmpty": "Click a star next to a file to keep it here.",
+  "grid": "Grid view",
+  "list": "List view",
+  "name": "Name",
+  "recent": "Last opened",
+  "folder": "Folder",
+  "search": "Search files or folders",
+  "count": "Slides",
+  "drafts": "Recovery copies",
+  "nothing": "No matching files",
+  "local": "Local files",
+  "blank": "Blank deck",
+  "used": "Opened",
+  "last": "Last saved",
+  "language": "Language"
+}

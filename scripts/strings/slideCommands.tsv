@@ -1,0 +1,103 @@
+minimize|Minimize UI|Свернуть панели
+restore|Expand panels|Развернуть панели
+hide|Hide UI|Скрыть интерфейс
+show|Show UI|Показать интерфейс
+outlines|Outlines|Контуры
+labels|Additional labels|Названия слоёв
+selectMatching|Select matching layers|Выбрать похожие слои
+matchType|Select all with same type|Выбрать слои того же типа
+matchFill|Select all with same fill|Выбрать с такой же заливкой
+matchStroke|Select all with same stroke|Выбрать с такой же обводкой
+matchFont|Select all with same font|Выбрать с таким же шрифтом
+matchName|Select all with same name|Выбрать с таким же именем
+matchEffect|Select all with same effect|Выбрать с таким же эффектом
+selectNone|Select none|Снять выделение
+rotateRight|Rotate 90° right|Повернуть на 90° вправо
+rotateLeft|Rotate 90° left|Повернуть на 90° влево
+rotateHalf|Rotate 180°|Повернуть на 180°
+removeFill|Remove fill|Убрать заливку
+removeStroke|Remove stroke|Убрать обводку
+swap|Swap fill and stroke|Поменять заливку и обводку
+cover|Set as thumbnail|Использовать как обложку
+resetCover|Reset thumbnail|Сбросить обложку
+clearSlide|Clear slide contents|Очистить слайд
+textDirection|Text direction|Направление текста
+textAuto|Auto|Автоматически
+textLeft|Left to right|Слева направо
+textRight|Right to left|Справа налево
+justify|Justify|По ширине
+adjust|Adjust|Изменить
+sizeDown|Decrease font size|Уменьшить шрифт
+sizeUp|Increase font size|Увеличить шрифт
+spacingDown|Decrease letter spacing|Уменьшить межбуквенный интервал
+spacingUp|Increase letter spacing|Увеличить межбуквенный интервал
+leadingDown|Decrease line height|Уменьшить межстрочный интервал
+leadingUp|Increase line height|Увеличить межстрочный интервал
+vector|Vector|Вектор
+editPath|Edit vector|Редактировать вектор
+exitPath|Finish editing vector|Завершить редактирование
+join|Join selection|Соединить точки
+smooth|Smooth join selection|Соединить точки плавно
+merge|Merge endpoints|Объединить конечные точки
+split|Break path|Разорвать контур
+heal|Delete and heal selection|Удалить с восстановлением контура
+simplify|Simplify straight segments|Упростить прямые отрезки
+reverse|Reverse path|Изменить направление контура
+replay|Run last plugin|Повторить последний плагин
+manage|Manage plugins…|Управление плагинами…
+openSample|Open example deck|Открыть пример
+export|Export slides|Экспорт слайдов
+selection|Selection|Выделение
+tools|Tools|Инструменты
+navigation|Navigation|Навигация
+basics|Essentials|Основные
+shortcutFilter|Search shortcuts|Найти сочетание клавиш
+shortcutEmpty|No matching shortcuts|Сочетаний не найдено
+guide|Stage guide|Руководство по Stage
+nudge|Nudge amount…|Шаг смещения…
+nudgeHeading|Nudge amount|Шаг смещения
+smallNudge|Small nudge|Малый шаг
+largeNudge|Big nudge|Большой шаг
+recentActions|Recents|Недавние
+suggestions|Suggestions|Рекомендации
+commonSettings|Common settings|Основные настройки
+skills|More actions|Другие действия
+clearRecent|Clear recent actions|Очистить недавние действия
+matchColor|Select layers with this color|Выбрать слои этого цвета
+detachColor|Detach color variable|Отвязать цветовую переменную
+colorUses|Paints using this color|Заливки и обводки этого цвета
+shadeOpacity|Shadow opacity|Непрозрачность тени
+selectSame|Select all with|Выбрать все слои с…
+matchText|Select all with same text properties|Выбрать с такими же свойствами текста
+matchInstance|Select all with same instance|Выбрать с таким же компонентом
+matchVariant|Select all with same variant|Выбрать с таким же вариантом
+preferences|Preferences|Настройки управления
+keyZoom|Keyboard zooms into selection|Приближать к выделению с клавиатуры
+invertZoom|Invert zoom direction|Инвертировать масштабирование
+ctrlMenu|Ctrl + click opens right click menus|Ctrl + щелчок открывает контекстное меню
+numbers|Use number keys for opacity|Задавать непрозрачность цифрами
+rotation|Use ⌘⌥↑/↓ to rotate layers|Поворачивать слои клавишами ⌘⌥↑/↓
+wheelZoom|Use scroll wheel zoom|Масштабировать колесом мыши
+rightPan|Right-click and drag to pan|Перемещать холст правой кнопкой мыши
+copyAs|Copy as|Копировать как
+copyText|Copy as text|Копировать как текст
+copyPNG|Copy as PNG|Копировать как PNG
+layoutTools|More layout options|Разметка и размеры
+removeLayout|Remove all auto layout|Убрать все авторазметки
+lockRatio|Lock aspect ratio|Зафиксировать пропорции
+unlockRatio|Unlock aspect ratio|Разблокировать пропорции
+resizeFit|Resize to fit|По размеру содержимого
+hugWidth|Set width to hug contents|Ширина по содержимому
+hugHeight|Set height to hug contents|Высота по содержимому
+fillWidth|Set width to fill container|Растянуть по ширине контейнера
+fillHeight|Set height to fill container|Растянуть по высоте контейнера
+slots|Slots|Слоты
+toSlot|Convert to slot|Преобразовать в слот
+toFrame|Convert to frame|Преобразовать во фрейм
+slotWrap|Wrap in new slot|Поместить в новый слот
+resetSlot|Reset slot|Сбросить содержимое слота
+resetInstance|Reset instance|Сбросить изменения экземпляра
+indentMore|Increase indentation|Увеличить отступ
+indentLess|Decrease indentation|Уменьшить отступ
+weightUp|Increase font weight|Увеличить толщину шрифта
+weightDown|Decrease font weight|Уменьшить толщину шрифта

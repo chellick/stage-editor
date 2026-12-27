@@ -1,0 +1,66 @@
+qr|QR code|QR-код
+trace|Vectorize image|Векторизовать изображение
+pattern|SVG patterns|Узоры SVG
+mesh|Mesh gradient|Сетчатый градиент
+newLayer|Insert layer|Вставить слой
+update|Update layer|Обновить слой
+updateHint|Updating redraws the generated paths in this layer. You can undo the change.|При обновлении сгенерированные контуры слоя будут построены заново. Действие можно отменить.
+newCopy|Insert a copy|Вставить копию
+target|Text or URL|Текст или ссылка
+targetHint|Paste a link, contact, or short message|Вставь ссылку, контакт или короткое сообщение
+paper|Background|Фон
+ink|Foreground|Цвет
+size|Side length|Сторона
+clearance|Quiet zone|Поля
+ecc|Error correction|Коррекция ошибок
+qrHint|The text is encoded on this Mac. Test the final slide with your phone camera.|Текст кодируется на этом Mac. Проверь готовый слайд камерой телефона.
+readable|Increase contrast between the code and its background.|Увеличь контраст между кодом и фоном.
+long|Shorten the message or reduce error correction.|Сократи сообщение или выбери меньшую коррекцию ошибок.
+invalid|Enter a color in #RRGGBB format.|Укажи цвет в формате #RRGGBB.
+unavailable|Could not prepare this image. Choose a PNG, JPEG or WebP file.|Не удалось подготовить изображение. Выбери PNG, JPEG или WebP.
+complex|This image has too many paths. Increase the noise filter or reduce detail.|Слишком много контуров. Усиль фильтр шума или уменьши детализацию.
+blank|No paths found. Try a different threshold or color mode.|Контуры не найдены. Измени порог или режим цвета.
+busy|Tracing locally…|Создаю контуры…
+local|Uses the original pixels. Inserts a separate, editable vector layer. Your image stays intact.|Использует исходное изображение. Векторная копия появится в новом слое, оригинал сохранится.
+open|Choose image…|Выбрать изображение…
+files|Drop an image or choose a file|Перетащи картинку или выбери файл
+mode|Mode|Режим
+bw|Black and white|Чёрно-белый
+poster|Illustration|Иллюстрация
+photo|Photo|Фото
+shape|Path shape|Форма контура
+spline|Smooth|Плавная
+polygon|Polygonal|Ломаная
+pixel|Pixels|Пиксели
+lineart|Line art|Штрихи
+detail|Detail|Детализация
+count|Colors|Цвета
+grain|Noise filter|Фильтр шума
+threshold|Threshold|Порог
+adaptive|Adaptive threshold|Адаптивный порог
+paths|Paths|Контуры
+original|Original|Оригинал
+result|Preview|Результат
+download|Save SVG|Сохранить SVG
+motif|Pattern|Узор
+dots|Dots|Точки
+squares|Checkerboard|Шахматная доска
+lines|Diagonal|Диагонали
+grid|Grid|Сетка
+waves|Waves|Волны
+plus|Crosses|Крестики
+density|Repeats|Повторы
+weight|Weight|Толщина
+transparent|Transparent background|Прозрачный фон
+full|Cover slide behind content|На весь слайд за содержимым
+small|Insert as an object|Вставить как объект
+meshHint|Drag the color points. In Design mode you can also adjust the Bézier handles.|Перетаскивай цветовые точки. В режиме дизайна можно править и ручки Безье.
+aurora|Aurora|Сияние
+sun|Dusk|Сумерки
+inkMesh|Ink|Чернила
+candy|Candy|Карамель
+seed|Color palette|Палитра
+edit|Edit generator|Настройки генератора
+editMesh|Edit mesh|Править сетку
+stale|The selected slide changed. Reopen this tool and try again.|Слайд изменился. Открой инструмент ещё раз.
+sourceSize|Choose an image under 64 MB and 48 megapixels.|Выбери изображение до 64 МБ и 48 мегапикселей.

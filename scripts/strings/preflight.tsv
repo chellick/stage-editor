@@ -1,0 +1,66 @@
+title|Check presentation|Проверить презентацию
+scan|Check again|Проверить ещё раз
+scanning|Checking the deck…|Проверяю презентацию…
+hint|Find missing files, broken links and text that may be cut off before presenting or exporting.|Перед показом или экспортом найдите потерянные файлы, неработающие ссылки и текст, который может обрезаться.
+all|All|Все
+errors|Errors|Ошибки
+warnings|Review|Проверить
+notes|Details|Сведения
+clean|No issues found|Проблем не найдено
+caption|Checks use local files and slide references. Web addresses are checked for format only.|Проверяются локальные файлы и переходы по слайдам. Для веб-ссылок проверяется только формат адреса.
+slides|Slides to present|Слайдов в показе
+media|Video and audio|Видео и аудио
+links|Links|Ссылки
+fonts|Fonts|Шрифты
+size|Embedded media|Медиафайлы
+missingClip|Video or audio file is missing|Нет оригинала видео или аудио
+missingImage|Image or video poster is missing|Нет изображения или обложки видео
+missingFont|Font unavailable|Шрифт недоступен
+savedText|Text uses saved outlines|Текст отображается по сохранённым контурам
+link|Slide link has no destination|Не найден слайд для перехода
+unsafe|Unsupported address format|Неподдерживаемый формат адреса
+timing|Slide may advance before the clip ends|Слайд сменится до конца ролика
+unplayable|Playback controls and autoplay are both off|Выключены и автовоспроизведение, и управление
+muted|Audio has no sound|У аудио выключен звук
+prototype|Prototype has missing targets|В прототипе отсутствуют экраны
+clips|Text may be clipped|Текст может обрезаться
+outside|Text extends past the slide edge|Текст выходит за край слайда
+placeholder|Empty media placeholder|Не заполнено место для медиа
+faint|Low contrast on a plain background|Текст плохо виден на однотонном фоне
+blank|Empty slide|Пустой слайд
+skip|Skipped slide|Скрытый слайд
+empty|No slides will play|Нет слайдов для показа
+oldStyle|Template update available|Есть обновление стиля
+current|Show layer|К слою
+goSlide|Go to slide|К слайду
+destination|Link to|Перейти на слайд
+linkTo|Change link|Изменить ссылку
+remove|Remove link|Убрать ссылку
+metadata|See details|Подробнее
+replaceClip|Replace file|Заменить файл
+enable|Show controls|Показать управление
+sound|Turn on sound|Включить звук
+extend|Extend slide|Увеличить время
+fit|Fit height|По высоте текста
+bring|Move inside|Переместить на слайд
+unskip|Show in presentation|Включить в показ
+skipThis|Skip|Пропустить
+updated|Presentation changed. Check again to update the list.|Презентация изменилась. Повторите проверку, чтобы обновить список.
+fixed|Changes applied. Use ⌘Z to undo.|Изменения применены. Отменить можно через ⌘Z.
+repair|Repair|Исправить
+copy|Save report|Сохранить отчёт
+listEmpty|No items in this category|В этой категории ничего нет
+skippedLabel|Hidden|Скрыт
+unknown|Unavailable|Нет данных
+noNotes|Slides with speaker notes|Слайды с заметками
+private|The report omits speaker notes, links and file paths.|В отчёт не включаются заметки, ссылки и пути к файлам.
+exportHint|Static pages show still frames. Use interactive HTML to keep playback and buttons.|В статичных форматах видео станет картинкой. Интерактивный HTML сохранит воспроизведение и кнопки.
+scanNotes|Only visible layers on included slides are checked.|Проверяются только видимые слои на слайдах, включённых в показ.
+incompatible|Media could not be decoded|Не удалось воспроизвести файл
+contrast|Contrast|Контраст
+alreadyFixed|The layer changed. Check the deck again.|Слой изменился. Запустите проверку ещё раз.
+library|Review update|Сравнить версии
+show|Present from here|Показать отсюда
+openFonts|Open fonts|К шрифтам
+choose|Choose file|Выбрать файл
+videoStill|Visible clips will become still frames in PDF and PNG.|В PDF и PNG вместо роликов будут неподвижные кадры.

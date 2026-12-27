@@ -1,0 +1,20 @@
+{
+  "title": "Publiczność na żywo",
+  "hint": "Pokaż slajdy i zbieraj głosy w tej samej sieci Wi-Fi.",
+  "network": "Sieć lokalna",
+  "privacy": "Link lokalny nie jest szyfrowany. Używaj tylko w zaufanej sieci. Każdy z linkiem widzi bieżący slajd i może głosować.",
+  "limits": "Notatki są prywatne. Wideo i dźwięk tylko na tym urządzeniu.",
+  "start": "Rozpocznij udostępnianie",
+  "stop": "Zakończ udostępnianie",
+  "join": "Zeskanuj, aby oglądać i głosować",
+  "pause": "Wstrzymaj",
+  "resume": "Wznów",
+  "viewers": "Widzowie",
+  "link": "Kopiuj link",
+  "copied": "Skopiowano link",
+  "offline": "Connect to a private Wi-Fi or Ethernet network, then try again.",
+  "failed": "Sharing stopped. Check local network access in System Settings and try again.",
+  "copyFailed": "Select the link and copy it manually.",
+  "refresh": "Odśwież",
+  "close": "Zamknij"
+}

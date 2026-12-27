@@ -1,0 +1,20 @@
+{
+  "title": "실시간 청중",
+  "hint": "같은 Wi-Fi에서 발표하고 투표를 받습니다.",
+  "network": "로컬 네트워크",
+  "privacy": "이 로컬 링크는 암호화되지 않습니다. 신뢰하는 네트워크에서만 사용하세요. 링크가 있는 사람은 누구나 현재 슬라이드를 보고 투표할 수 있습니다.",
+  "limits": "발표자 노트는 비공개입니다. 동영상과 오디오는 이 기기에서만 재생됩니다.",
+  "start": "공유 시작",
+  "stop": "공유 중지",
+  "join": "스캔하여 보고 투표하기",
+  "pause": "일시 중지",
+  "resume": "재개",
+  "viewers": "시청자",
+  "link": "링크 복사",
+  "copied": "링크 복사됨",
+  "offline": "Connect to a private Wi-Fi or Ethernet network, then try again.",
+  "failed": "Sharing stopped. Check local network access in System Settings and try again.",
+  "copyFailed": "Select the link and copy it manually.",
+  "refresh": "새로고침",
+  "close": "닫기"
+}

@@ -1,0 +1,65 @@
+import { expect, test, useEditorSetup } from '#tests/e2e/fixtures'
+import { deckDriver } from '#tests/helpers/canvas/deck-driver'
+
+test.use({ locale: 'en-US' })
+
+const editor = useEditorSetup()
+const deck = deckDriver(() => editor.page)
+const tree = () => editor.page.getByTestId('slides-panel').getByRole('tree')
+const row = (index: number) => tree().locator('[aria-posinset="' + String(index) + '"]')
+
+test.afterEach(async () => {
+  await deck.close()
+})
+
+test('long filmstrip follows jumps and keyboard focus while keeping a bounded list of thumbnails', async () => {
+  const ids = await deck.open([20, 20, 20, 20, 20])
+  await deck.show(ids[0])
+  await expect(tree()).toHaveAttribute('data-slide-total', '100')
+  expect(await tree().getByRole('treeitem').count()).toBeLessThan(30)
+  await deck.show(ids[97])
+  await expect(row(98)).toBeInViewport()
+  await expect(row(98)).toHaveAttribute('aria-selected', 'true')
+  await row(98).click()
+  await row(98).press('ArrowDown')
+  await expect(row(99)).toBeFocused()
+  expect(await deck.staged()).toBe(ids[98])
+  await row(99).press('ArrowDown')
+  expect(await deck.staged()).toBe(ids[99])
+  await expect(row(100)).toBeInViewport()
+  await expect(row(100).locator('img')).toBeVisible()
+  await row(100).click({ button: 'right' })
+  await expect(editor.page.getByRole('menu')).toBeVisible()
+  await editor.page.keyboard.press('Escape')
+  for (let i = 100; i > 88; i--) await row(i).press('ArrowUp')
+  expect(await deck.staged()).toBe(ids[87])
+  await expect(row(88)).toBeInViewport()
+  await editor.page.getByTestId('slides-toggle-view').click()
+  await expect(tree()).toHaveCount(0)
+  await editor.page.getByTestId('slides-toggle-view').click()
+  await expect(row(88)).toBeInViewport()
+  await expect(row(88)).toHaveAttribute('aria-selected', 'true')
+})
+
+test('folded section, scrolling and drag reorder preserve slide identity', async () => {
+  const ids = await deck.open([20, 20, 20, 20])
+  await deck.show(ids[0])
+  const toggle = row(1).getByTestId('slides-section-toggle')
+  await toggle.click()
+  await expect(row(2)).toHaveAttribute('aria-setsize', '61')
+  await row(1).press('ArrowDown')
+  expect(await deck.staged()).toBe(ids[20])
+  await toggle.click()
+  await expect(row(21)).toHaveAttribute('aria-setsize', '80')
+  await tree().evaluate((list) => {
+    list.scrollTop = list.scrollHeight
+  })
+  await expect(row(80)).toBeInViewport()
+  await row(78).click()
+  const y = await row(80).evaluate((item) => item.clientHeight * 0.75)
+  await row(78).dragTo(row(80), { targetPosition: { x: 50, y } })
+  const order = await deck.order()
+  expect(order.at(-1)?.slice(-3)).toEqual([ids[78], ids[79], ids[77]])
+  await editor.page.keyboard.press('ControlOrMeta+z')
+  expect((await deck.order()).flat()).toEqual(ids)
+})

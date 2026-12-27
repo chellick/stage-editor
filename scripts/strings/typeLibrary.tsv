@@ -1,0 +1,64 @@
+title|My fonts|Мои шрифты
+personal|Add fonts to Stage|Добавить шрифты в Stage
+hint|Available across local documents on this device. TTF, OTF, TTC, OTC and WOFF2.|Для всех локальных документов на этом устройстве. TTF, OTF, TTC, OTC и WOFF2.
+add|Add fonts…|Добавить…
+invalid|This file has no supported font faces.|Файл не содержит поддерживаемых начертаний.
+tooLarge|Select a valid font file up to 64 MB.|Выберите корректный файл шрифта до 64 МБ.
+remove|Remove from Stage|Удалить из Stage
+removed|Removed. Open documents may keep using the font until you restart Stage.|Шрифт удалён. В открытых документах он доступен до перезапуска Stage.
+pack|Offline Google Fonts|Google Fonts без интернета
+browse|Browse|Обзор
+hide|Hide|Скрыть
+families|families|семейств
+cyrillic|Cyrillic|Кириллица
+sample|Sphinx of black quartz, judge my vow|Съешь ещё этих мягких французских булок
+preview|Preview text|Текст для примера
+family|Font family|Семейство
+noMatch|No fonts found|Нет подходящих шрифтов
+all|All fonts|Все шрифты
+favorites|Favorites|Избранное
+recent|Recent|Недавние
+addFavorite|Add to favorites|В избранное
+removeFavorite|Remove from favorites|Из избранного
+packOnly|Offline library|Локальная библиотека
+custom|My imports|Мои файлы
+sans|Sans serif|Без засечек
+serif|Serif|С засечками
+hand|Handwriting|Рукописные
+display|Display|Декоративные
+mono|Monospace|Моноширинные
+filter|Filter fonts|Фильтр шрифтов
+source|Source|Источник
+personalBadge|Mine|Мои
+device|Installed|На Mac
+showSample|Preview with my text|Посмотреть на своём тексте
+allTab|All|Все
+myTab|My fonts|Мои
+myFiles|My files|Мои файлы
+search|Search fonts|Поиск шрифтов
+clearSearch|Clear search|Очистить поиск
+allStyles|All styles|Все стили
+styleGroup|Category|Категория
+faceGroup|Available styles|Начертания
+variable|Variable|Вариативные
+bold|With bold|С полужирным
+italic|With italic|С курсивом
+example|Preview|Пример
+manage|Manage fonts|Управление шрифтами
+upload|Add fonts…|Добавить шрифты…
+uploadHint|Choose or drop TTF, OTF, TTC, OTC or WOFF2 files up to 64 MB each.|Выберите или перетащите файлы TTF, OTF, TTC, OTC или WOFF2 до 64 МБ каждый.
+reset|Show all fonts|Показать все шрифты
+resetFilters|Reset filters|Сбросить фильтры
+noImports|No fonts added yet|Вы ещё не добавили шрифты
+noStars|No favorites yet|В избранном пока пусто
+starHint|Use the star next to a font to keep it here.|Нажмите звёздочку рядом со шрифтом, чтобы добавить его сюда.
+noRecent|No recent fonts|Недавних шрифтов пока нет
+recentHint|Fonts you choose will appear here.|Здесь появятся шрифты, которые вы выберете.
+tryOther|Try another name or reset the filters.|Попробуйте другое название или сбросьте фильтры.
+uploadFailed|Couldn’t add a font|Не удалось добавить шрифт
+added|Added to My files|Добавлено в «Мои файлы»
+libraryIssue|Couldn’t load the font list|Не удалось загрузить список шрифтов
+installed|System fonts|Системные шрифты
+builtIn|Built in|Встроен
+choose|Choose a font|Выбрать шрифт
+selectFont|Use this font|Применить шрифт

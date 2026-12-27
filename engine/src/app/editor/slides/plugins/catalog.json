@@ -1,0 +1,82 @@
+[
+  {
+    "id": "barchart",
+    "name": "Bar Chart Sample"
+  },
+  {
+    "id": "circletext",
+    "name": "Circle Text Sample"
+  },
+  {
+    "id": "create-rects-shapes",
+    "name": "Conditional Plugin"
+  },
+  {
+    "id": "create-shapes-connectors",
+    "name": "Create Shapes & Connectors"
+  },
+  {
+    "id": "document-change",
+    "name": "Document Change Sample"
+  },
+  {
+    "id": "stats",
+    "name": "Document Statistics Sample"
+  },
+  {
+    "id": "go-to",
+    "name": "Go to"
+  },
+  {
+    "id": "icon-drag-and-drop",
+    "name": "Icon Drag-and-Drop Sample"
+  },
+  {
+    "id": "invert-image",
+    "name": "Invert Image Color Sample"
+  },
+  {
+    "id": "piechart",
+    "name": "Pie Chart Sample"
+  },
+  {
+    "id": "png-crop",
+    "name": "PNG Crop"
+  },
+  {
+    "id": "post-message",
+    "name": "Post Message"
+  },
+  {
+    "id": "resizer",
+    "name": "Resizer"
+  },
+  {
+    "id": "sierpinski",
+    "name": "Sierpinski Sample"
+  },
+  {
+    "id": "styles-to-variables",
+    "name": "Styles to Variables"
+  },
+  {
+    "id": "svg-inserter",
+    "name": "SVG Inserter"
+  },
+  {
+    "id": "text-review",
+    "name": "Text Review"
+  },
+  {
+    "id": "text-search",
+    "name": "Text Search Sample"
+  },
+  {
+    "id": "variables-import-export",
+    "name": "Variables Import Export"
+  },
+  {
+    "id": "vector-path",
+    "name": "Vector Path Sample"
+  }
+]

@@ -1,0 +1,20 @@
+export const audienceMessageDefaults = {
+  "title": "Live audience",
+  "hint": "Present slides and collect votes on the same Wi-Fi.",
+  "network": "Local network",
+  "privacy": "This local link is unencrypted. Only use it on a trusted network. Anyone with the link can see the current slide and vote.",
+  "limits": "Speaker notes stay private. Video and audio play only on this device.",
+  "start": "Start sharing",
+  "stop": "Stop sharing",
+  "join": "Scan to follow along and vote",
+  "pause": "Pause sharing",
+  "resume": "Resume sharing",
+  "viewers": "Viewers",
+  "link": "Copy link",
+  "copied": "Link copied",
+  "offline": "Connect to a private Wi-Fi or Ethernet network, then try again.",
+  "failed": "Sharing stopped. Check local network access in System Settings and try again.",
+  "copyFailed": "Select the link and copy it manually.",
+  "refresh": "Refresh",
+  "close": "Close"
+}

@@ -1,0 +1,48 @@
+title|Libraries|Библиотеки
+components|Components and styles|Компоненты и стили
+edit|Manage libraries…|Управление библиотеками…
+publish|Publish on this Mac…|Опубликовать на этом Mac…
+local|On this Mac|На этом Mac
+localHint|Other decks on this Mac can use a copy of the assets you publish. Save the source deck to keep an editable original.|В других презентациях на этом Mac появится копия выбранных элементов. Сохраните исходный файл, чтобы потом редактировать оригинал.
+available|Available on this Mac|Доступны на этом Mac
+browse|Choose libraries for this file. You can also import the published assets of a .deck or .fig file.|Подключите нужные библиотеки или импортируйте опубликованные элементы из файла .deck или .fig.
+clash|This library has a newer version. Open the latest source or publish a copy under another ID.|В библиотеке уже есть более новая версия. Откройте свежий исходник или опубликуйте копию с другим ID.
+copy|Publish as a separate library|Опубликовать отдельной библиотекой
+newVersion|An update is available|Доступно обновление
+styles|Template style library|Библиотека стилей слайдов
+stylesHint|Save colors and text styles together and reuse them across presentations. Changes stay here until you accept them in another file.|Сохраняйте палитры и стили текста для других презентаций. В каждом файле вы сами выбираете, когда применять обновления.
+save|Save current style|Сохранить текущий стиль
+apply|Use on selection|На выбранные
+all|Use on all slides|На все слайды
+name|Style name|Название стиля
+current|Current slide|Текущий слайд
+using|Linked slides in this deck|Связанные слайды в файле
+ready|Up to date|Актуальная версия
+locally|Edited in this file|Изменён в этом файле
+update|Update linked slides|Обновить связанные
+refresh|Restore from library|Восстановить из библиотеки
+replace|Publish changes|Опубликовать изменения
+new|Save as new|Сохранить как новый
+added|Saved on this Mac|Сохранено на этом Mac
+discard|Unlink this slide|Отвязать слайд
+confirm|Remove this style from the library? Slides using it will keep their appearance.|Удалить стиль из библиотеки? Оформление слайдов сохранится.
+delete|Remove from library|Удалить из библиотеки
+restore|Revert|Откатить
+export|Export style|Экспортировать стиль
+import|Import style|Импортировать стиль
+search|Find a style or font|Найти стиль или шрифт
+none|No saved styles|Здесь пока нет стилей
+format|Select a valid Stage style file (.json).|Выберите корректный файл стиля Stage (.json).
+preview|Preview|Предпросмотр
+history|History|История
+empty|No matches|Ничего не найдено
+colors|Colors|Цвета
+type|Text styles|Стили текста
+review|Review changes|Просмотреть изменения
+diff|Changes in the library|Изменения в библиотеке
+diffLocal|Local changes will be replaced. You can undo this in your deck.|Локальные правки будут заменены. В презентации это можно отменить.
+pending|Updates|Обновления
+noSource|Saved on another Mac or removed|Сохранено на другом Mac или удалено
+change|Publish the edited style to the library. You will be able to review it in other decks.|Обновите стиль в библиотеке. В других файлах изменения можно будет просмотреть перед применением.
+cached|Reading published assets…|Читаю опубликованные элементы…
+useCurrent|Save this slide’s style in the local library|Сохранить стиль этого слайда в локальную библиотеку

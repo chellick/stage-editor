@@ -1,0 +1,48 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+*{box-sizing:border-box}
+body{margin:18px 16px;color:#252525;font:12px system-ui}
+strong,small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+strong{font-size:14px}small{height:20px;margin-top:3px;color:#777;font-size:12px}
+form{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+label{flex:1;min-width:0;color:#666;font-size:11px}
+input,button{width:100%;height:34px;margin-top:6px;border:0;border-radius:7px;background:#f2f2f2;padding:0 10px;font:inherit;color:#222}
+button{color:white;background:#2c2c2c;font-weight:600;cursor:pointer}
+button:disabled{opacity:.35}button:enabled:hover{background:#ff5c16}
+</style>
+<strong id="name"></strong>
+<small id="size"></small>
+<form>
+  <label><span>Columns</span><input id="columns" required type="number" min="1" max="10"></label>
+  <label><span>Rows</span><input id="rows" required type="number" min="1" max="10"></label>
+  <label><span>Gap</span><input id="gap" required type="number" min="0" max="1000"></label>
+  <button id="submit" type="button" disabled>Repeat</button>
+</form>
+<script>
+const byId = id => document.getElementById(id)
+const send = pluginMessage => parent.postMessage({pluginMessage}, '*')
+onmessage = e => {
+  const info = e.data.pluginMessage
+  if (!info) return
+  if (info.grid) {
+    for (const [key, value] of Object.entries(info.grid)) byId(key).value = value
+    return
+  }
+  if (info.ru) {
+    document.querySelectorAll('span').forEach((el, i) => el.textContent = ['Столбцы','Строки','Зазор'][i])
+    byId('submit').textContent = 'Создать сетку'
+  }
+  byId('submit').disabled = !info.usable
+  byId('name').textContent = info.title
+  byId('size').textContent = info.size
+}
+byId('submit').onclick = e => {
+  e.preventDefault()
+  if (!document.querySelector('form').reportValidity()) return
+  const input = {type:'repeat'}
+  for (const field of document.querySelectorAll('input')) input[field.id] = field.valueAsNumber
+  send(input)
+}
+send({type:'init'})
+</script>

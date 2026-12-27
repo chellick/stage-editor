@@ -1,0 +1,39 @@
+.stage-note-body {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.stage-note-body :is(ul, ol) {
+  padding-inline-start: 1.65em;
+  margin: 0;
+}
+.stage-note-body ul {
+  list-style: disc;
+}
+.stage-note-body ol {
+  list-style: decimal;
+}
+.stage-note-body li {
+  display: list-item;
+}
+.stage-note-body li::marker {
+  font-variant-numeric: tabular-nums;
+}
+.stage-note-body mark {
+  color: #291d0b;
+  background: #ffe589;
+}
+.stage-note-body strong {
+  font-weight: 700;
+}
+.stage-note-body em {
+  font-style: italic;
+}
+.stage-note-body s {
+  text-decoration: line-through;
+}
+.stage-note-body u {
+  text-decoration: underline;
+}
+.stage-note-body code {
+  font-family: ui-monospace, monospace;
+}

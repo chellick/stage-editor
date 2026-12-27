@@ -1,0 +1,59 @@
+title|Chat with Codex|Чат с Codex
+subtitle|ChatGPT sign-in|Вход через ChatGPT
+ready|ChatGPT connected|ChatGPT подключён
+checking|Checking Codex…|Проверяю Codex…
+login|Sign in with ChatGPT using codex login in Terminal. Then retry.|Выполните codex login в Терминале, войдите через ChatGPT и повторите проверку.
+missing|Install Codex CLI, then sign in with ChatGPT using codex login.|Установите Codex CLI и войдите через ChatGPT командой codex login.
+connection|Could not reach Codex. Check the connection and try again.|Не удалось связаться с Codex. Проверьте подключение и повторите запрос.
+version|Update Codex CLI to use Codex in Stage.|Обновите Codex CLI для работы с Codex в Stage.
+quota|ChatGPT usage limit reached. Try again later.|Достигнут лимит ChatGPT. Попробуйте позже.
+timeout|Codex took too long to reply. Try a shorter prompt.|Codex не успел ответить. Попробуйте сократить запрос.
+invalid|The draft could not be verified. Ask Codex to simplify it.|Не удалось проверить предложение. Попросите Codex упростить правки.
+busy|Another Codex request is in progress.|Codex ещё отвечает в другой вкладке.
+cancelled|Request stopped.|Запрос остановлен.
+retry|Retry|Повторить
+context|Context|Контекст
+none|No slide data|Без слайдов
+selection|Selection|Выделение
+slide|Current slide|Этот слайд
+deck|Whole deck|Вся презентация
+includeNotes|Include presenter notes|Включить заметки
+privacy|Send shares the prompt, selected text, attachments and recent chat with ChatGPT through Codex.|При отправке ChatGPT получит запрос, выбранный текст, вложение и последние сообщения через Codex.
+private|Only on this Mac|Только на этом Mac
+welcome|What are we working on?|С чем помочь?
+intro|Select text on the canvas or pick a slide. You can keep editing while we chat.|Выберите текст или слайд на холсте. Во время разговора можно продолжать редактирование.
+shorten|Shorten the text by a third. Keep the facts.|Сократи текст на треть. Сохрани факты.
+review|How can I make this slide clearer?|Как сделать слайд понятнее?
+create|Create three slides on a topic|Создать три слайда на заданную тему
+createPrompt|Draft three slides about|Подготовь три слайда на тему
+slideLabel|Slide|Слайд
+dismissed|Proposal declined|Правки отклонены
+script|Draft presenter notes for this slide.|Напиши заметки для выступления по этому слайду.
+question|Ask Codex…|Спроси Codex…
+send|Send|Отправить
+stop|Stop|Остановить
+clear|New chat|Новый чат
+thinking|Codex is preparing a reply…|Codex готовит ответ…
+changes|Proposed edits|Предложенные правки
+apply|Apply edits|Применить правки
+insert|Insert slides|Вставить слайды
+inserted|Slides inserted|Слайды добавлены
+applied|Changes applied|Правки внесены
+discard|Dismiss|Отклонить
+tooMuch|Select a smaller portion of the deck or turn off notes.|Выберите меньший фрагмент презентации или отключите заметки.
+noSelection|Select a text layer, group or slide first.|Сначала выберите текст, группу или слайд.
+noText|No text in this scope|В выбранной области нет текста
+source|Preview what will be sent|Что отправится
+remove|Remove attachment|Убрать вложение
+newSlides|New slides|Новые слайды
+editDraft|Edit draft|Изменить черновик
+attach|Attach text from a document|Добавить текст из документа
+notes|Speaker notes|Заметки
+fields|Text fields|Текстовые поля
+chat|Recent messages|Последние сообщения
+askAgain|Use as a new prompt|Повторить запрос
+updated|The text has changed since this suggestion. Ask for a new one.|Текст изменился с момента запроса. Запросите правки ещё раз.
+shortenAction|Shorten|Сократить
+reviewAction|Review|Проверить
+scriptAction|Notes|Заметки
+createAction|New slides|Создать слайды
